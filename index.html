@@ -22,12 +22,11 @@ html,body{margin:0; padding:0; overflow-x:hidden}
 body{background:var(--navy); color:var(--txt);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; min-height:100vh}
 /* ---------- Encabezado escénico ---------- */
-.hero{position:relative; overflow:hidden; text-align:center; padding:56px 12px 34px;
-  background:
-    radial-gradient(120px 60px at 12% 30%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
-    radial-gradient(160px 80px at 88% 22%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
-    linear-gradient(180deg,#57b6ff 0%, #2f7fe0 46%, #1c56d6 70%, #123a8f 100%)}
-.hero::after{content:""; position:absolute; left:0; right:0; bottom:0; height:26px;
+.hero{position:relative; overflow:hidden; text-align:center; padding:0;
+  background:#081233}
+.hero .logo-banner{display:block; width:100%; height:auto}
+.vh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.hero::after{content:""; display:none; position:absolute; left:0; right:0; bottom:0; height:26px;
   background:
     radial-gradient(60px 26px at 8% 100%, #2e9e4f 98%, transparent),
     radial-gradient(90px 30px at 30% 100%, #37b45c 98%, transparent),
@@ -175,10 +174,8 @@ footer .byline{font-size:17px}
     <button class="hbtn" id="langBtn">EN</button>
     <button class="hbtn" id="adminBtn">⚙️</button>
   </div>
-  <img class="logo" src="assets/logo.png" alt="MapleStory Bestiario — Guía de Monstruos, Drops y Mapas · By Nilltrom">
-  <h1>MapleStory <span class="red">Clásico</span></h1>
-  <span class="ribbon" data-i="ribbon">Guía de Monstruos</span>
-  <div class="byline"><span class="crown">👑</span> By Nilltrom <span class="crown">👑</span></div>
+  <img class="logo-banner" src="assets/logo.png" alt="MapleStory Bestiario — Guía de Monstruos, Drops y Mapas · By Nilltrom">
+  <h1 class="vh">MapleStory Clásico — Guía de Monstruos · By Nilltrom</h1>
 </header>
 
 <nav class="tabs">
