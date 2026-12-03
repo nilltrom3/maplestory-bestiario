@@ -1,0 +1,33 @@
+/* Bestiario Maple Classic — service worker
+   App shell + datos: cache-first con actualización en segundo plano,
+   para consultar sin conexión lo ya cargado. */
+const CACHE = 'bestiario-v1';
+const CORE = [
+  './', './index.html', './app.js', './manifest.json',
+  './assets/icon-192.png', './assets/icon-512.png',
+  './data/monsters.json', './data/items.json', './data/monster_drops.json',
+  './data/maps.json', './data/monster_maps.json', './data/regions.json',
+  './data/market_prices.json', './data/sources.json'
+];
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(
+    ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET') return;
+  e.respondWith(
+    caches.match(e.request).then(hit => {
+      const net = fetch(e.request).then(r => {
+        if (r && r.ok && new URL(e.request.url).origin === location.origin) {
+          const copy = r.clone();
+          caches.open(CACHE).then(c => c.put(e.request, copy));
+        }
+        return r;
+      }).catch(() => hit);
+      return hit || net;
+    })
+  );
+});

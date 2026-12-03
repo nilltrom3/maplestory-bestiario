@@ -1,0 +1,5921 @@
+[
+ {
+  "id": "080000000",
+  "name": "1st Accompaniment <1st Stage>",
+  "region": "Hidden Street",
+  "monsters": [
+   800000
+  ],
+  "level_range": [
+   21,
+   21
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080000500",
+  "name": "1st Accompaniment <Bonus>",
+  "region": "Hidden Street",
+  "monsters": [
+   13,
+   19
+  ],
+  "level_range": [
+   14,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080000400",
+  "name": "1st Accompaniment <Last Stage>",
+  "region": "Hidden Street",
+  "monsters": [
+   800001,
+   800002,
+   800003
+  ],
+  "level_range": [
+   25,
+   32
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000020",
+  "name": "3-Way Road-Split",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_range": [
+   1,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001020",
+  "name": "A Hill West of Henesys",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "level_range": [
+   2,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007010",
+  "name": "A Look-Out Shed Around the Beach",
+  "region": "Florina Road",
+  "monsters": [
+   35,
+   36
+  ],
+  "level_range": [
+   37,
+   38
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000000050",
+  "name": "A Split Road",
+  "region": "Maple Road",
+  "monsters": [
+   3,
+   4,
+   5
+  ],
+  "level_range": [
+   2,
+   4
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001002",
+  "name": "An Empty House",
+  "region": "Hidden Street",
+  "monsters": [
+   9
+  ],
+  "level_range": [
+   8,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005100",
+  "name": "Another Path",
+  "region": "Dungeon",
+  "monsters": [
+   37
+  ],
+  "level_range": [
+   40,
+   40
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006162",
+  "name": "Another Sanctuary",
+  "region": "Deep Passage",
+  "monsters": [
+   33,
+   56,
+   62,
+   63
+  ],
+  "level_range": [
+   35,
+   59
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080001000",
+  "name": "Ant Tunnel For Bowman",
+  "region": "Hidden Street",
+  "monsters": [
+   800010,
+   800011
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005060",
+  "name": "Ant Tunnel I",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21
+  ],
+  "level_range": [
+   22,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005061",
+  "name": "Ant Tunnel II",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21
+  ],
+  "level_range": [
+   22,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005062",
+  "name": "Ant Tunnel III",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21
+  ],
+  "level_range": [
+   22,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005063",
+  "name": "Ant Tunnel IV",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21
+  ],
+  "level_range": [
+   22,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005070",
+  "name": "Ant Tunnel Park",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21,
+   23
+  ],
+  "level_range": [
+   22,
+   27
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003100",
+  "name": "B1 <Area 1>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   90
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003101",
+  "name": "B1 <Area 2>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   93
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003102",
+  "name": "B1 <Subway Depot>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   14
+  ],
+  "level_range": [
+   15,
+   15
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003105",
+  "name": "B2 <Subway Depot>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   32,
+   33
+  ],
+  "level_range": [
+   34,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003106",
+  "name": "B3 <Area 1>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   93
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003109",
+  "name": "B3 <Subway Depot>",
+  "region": "Line 3 Construction Site",
+  "monsters": [
+   33,
+   34,
+   43
+  ],
+  "level_range": [
+   35,
+   48
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000022",
+  "name": "Beach Hunting Ground",
+  "region": "Hidden Street",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_range": [
+   1,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003112",
+  "name": "Cabin of the Forsaken",
+  "region": "Hidden Street",
+  "monsters": [
+   700006
+  ],
+  "level_range": [
+   48,
+   48
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004140",
+  "name": "Camp 1",
+  "region": "Victoria Road",
+  "monsters": [
+   67,
+   68
+  ],
+  "level_range": [
+   57,
+   63
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004141",
+  "name": "Camp 2",
+  "region": "Victoria Road",
+  "monsters": [
+   67,
+   68
+  ],
+  "level_range": [
+   57,
+   63
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004142",
+  "name": "Camp 3",
+  "region": "Victoria Road",
+  "monsters": [
+   67,
+   68
+  ],
+  "level_range": [
+   57,
+   63
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003011",
+  "name": "Caution Falling Down",
+  "region": "Hidden Street",
+  "monsters": [
+   9,
+   12,
+   16
+  ],
+  "level_range": [
+   8,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001073",
+  "name": "Cave Within the Cave",
+  "region": "Hidden Street",
+  "monsters": [
+   1039
+  ],
+  "level_range": [
+   43,
+   43
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007031",
+  "name": "Clang and Lorang",
+  "region": "Florina Road",
+  "monsters": [
+   36,
+   41,
+   44
+  ],
+  "level_range": [
+   38,
+   49
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000050",
+  "name": "Cloud Park I",
+  "region": "Orbis",
+  "monsters": [
+   1019
+  ],
+  "level_range": [
+   35,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000080",
+  "name": "Cloud Park II",
+  "region": "Orbis",
+  "monsters": [
+   1019,
+   1036
+  ],
+  "level_range": [
+   35,
+   42
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000082",
+  "name": "Cloud Park III",
+  "region": "Orbis",
+  "monsters": [
+   1019,
+   1042
+  ],
+  "level_range": [
+   35,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000084",
+  "name": "Cloud Park IV",
+  "region": "Orbis",
+  "monsters": [
+   25,
+   1019,
+   1042
+  ],
+  "level_range": [
+   29,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000087",
+  "name": "Cloud Park V",
+  "region": "Orbis",
+  "monsters": [
+   1042,
+   1051
+  ],
+  "level_range": [
+   45,
+   52
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000088",
+  "name": "Cloud Park VI",
+  "region": "Orbis",
+  "monsters": [
+   25,
+   1042,
+   1051
+  ],
+  "level_range": [
+   29,
+   52
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001032",
+  "name": "Cold Field I",
+  "region": "El Nath",
+  "monsters": [
+   1055,
+   1060
+  ],
+  "level_range": [
+   55,
+   59
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001033",
+  "name": "Cold Field II",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049,
+   1055,
+   1060,
+   1062
+  ],
+  "level_range": [
+   50,
+   60
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003080",
+  "name": "Construction Site North of Kerning City",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   9,
+   11,
+   12,
+   15,
+   16
+  ],
+  "level_range": [
+   4,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005031",
+  "name": "Damp Forest",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   12,
+   18
+  ],
+  "level_range": [
+   6,
+   21
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005030",
+  "name": "Damp Tree-Forest",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   12,
+   18,
+   20
+  ],
+  "level_range": [
+   6,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001052",
+  "name": "Dangerous Cliff",
+  "region": "El Nath",
+  "monsters": [
+   1056,
+   1057,
+   1073,
+   1085
+  ],
+  "level_range": [
+   56,
+   82
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003093",
+  "name": "Dangerous Croko I",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   18,
+   29,
+   46
+  ],
+  "level_range": [
+   6,
+   52
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003094",
+  "name": "Dangerous Croko II",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   18,
+   46
+  ],
+  "level_range": [
+   6,
+   52
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001002",
+  "name": "Dangerous Forest",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005065",
+  "name": "Dangerous Steam",
+  "region": "Dungeon",
+  "monsters": [
+   17,
+   19,
+   21
+  ],
+  "level_range": [
+   20,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004101",
+  "name": "Dangerous Valley",
+  "region": "Hidden Street",
+  "monsters": [
+   30,
+   40
+  ],
+  "level_range": [
+   32,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004102",
+  "name": "Dangerous Valley II",
+  "region": "Hidden Street",
+  "monsters": [
+   30,
+   40,
+   50
+  ],
+  "level_range": [
+   32,
+   60
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005064",
+  "name": "Dark Cave",
+  "region": "Dungeon",
+  "monsters": [
+   17,
+   19,
+   21
+  ],
+  "level_range": [
+   20,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001064",
+  "name": "Dead Mine I",
+  "region": "El Nath",
+  "monsters": [
+   1032,
+   1059
+  ],
+  "level_range": [
+   41,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001065",
+  "name": "Dead Mine II",
+  "region": "El Nath",
+  "monsters": [
+   1032,
+   1059
+  ],
+  "level_range": [
+   41,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001066",
+  "name": "Dead Mine III",
+  "region": "El Nath",
+  "monsters": [
+   1032,
+   1059
+  ],
+  "level_range": [
+   41,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001067",
+  "name": "Dead Mine IV",
+  "region": "El Nath",
+  "monsters": [
+   1032,
+   1059
+  ],
+  "level_range": [
+   41,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006120",
+  "name": "Decayed Tunnel I",
+  "region": "Deep Passage",
+  "monsters": [
+   23,
+   60
+  ],
+  "level_range": [
+   27,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006130",
+  "name": "Decayed Tunnel II",
+  "region": "Deep Passage",
+  "monsters": [
+   34,
+   38,
+   56,
+   59
+  ],
+  "level_range": [
+   35,
+   47
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006140",
+  "name": "Decayed Tunnel III",
+  "region": "Deep Passage",
+  "monsters": [
+   56,
+   59,
+   61
+  ],
+  "level_range": [
+   42,
+   54
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005066",
+  "name": "Deep Ant Tunnel I",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21,
+   23,
+   34
+  ],
+  "level_range": [
+   22,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005067",
+  "name": "Deep Ant Tunnel II",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   21,
+   23
+  ],
+  "level_range": [
+   22,
+   27
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005020",
+  "name": "Deep Forest",
+  "region": "Dungeon",
+  "monsters": [
+   2,
+   6,
+   7,
+   11,
+   13,
+   19,
+   20
+  ],
+  "level_range": [
+   1,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004100",
+  "name": "Deep Valley I",
+  "region": "Warning Street",
+  "monsters": [
+   3,
+   5,
+   11,
+   15,
+   20,
+   22,
+   30
+  ],
+  "level_range": [
+   2,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004110",
+  "name": "Deep Valley II",
+  "region": "Warning Street",
+  "monsters": [
+   11,
+   15,
+   20,
+   22,
+   30
+  ],
+  "level_range": [
+   11,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004120",
+  "name": "Deep Valley III",
+  "region": "Warning Street",
+  "monsters": [
+   11,
+   15,
+   20,
+   22,
+   30
+  ],
+  "level_range": [
+   11,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006161",
+  "name": "Dilapidated Tomb",
+  "region": "Deep Passage",
+  "monsters": [
+   26,
+   62,
+   63
+  ],
+  "level_range": [
+   29,
+   59
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000083",
+  "name": "Disposed Flower Garden",
+  "region": "Orbis",
+  "monsters": [
+   1019,
+   1036,
+   1042
+  ],
+  "level_range": [
+   35,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002027",
+  "name": "Downstairs at the Forest",
+  "region": "Hidden Street",
+  "monsters": [
+   7,
+   13,
+   19,
+   35
+  ],
+  "level_range": [
+   6,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005075",
+  "name": "Drake Hunting Ground",
+  "region": "Dungeon",
+  "monsters": [
+   19,
+   34,
+   45
+  ],
+  "level_range": [
+   22,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005090",
+  "name": "Drake's Meal Table",
+  "region": "Dungeon",
+  "monsters": [
+   2,
+   37,
+   45,
+   51
+  ],
+  "level_range": [
+   1,
+   62
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002031",
+  "name": "Dungeon, Southern Forest I",
+  "region": "Victoria Road",
+  "monsters": [
+   7
+  ],
+  "level_range": [
+   6,
+   6
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002032",
+  "name": "Dungeon, Southern Forest II",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13
+  ],
+  "level_range": [
+   6,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002033",
+  "name": "Dungeon, Southern Forest III",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13
+  ],
+  "level_range": [
+   6,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002034",
+  "name": "Dungeon, Southern Forest IV",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13,
+   16,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004090",
+  "name": "East Domain of Perion",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   11,
+   13,
+   15,
+   20
+  ],
+  "level_range": [
+   1,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000000030",
+  "name": "East Entrance to Mushroom Town",
+  "region": "Maple Road",
+  "monsters": [
+   1
+  ],
+  "level_range": [
+   1,
+   1
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004050",
+  "name": "East Rocky Mountain I",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   5,
+   6,
+   11
+  ],
+  "level_range": [
+   2,
+   11
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004051",
+  "name": "East Rocky Mountain II",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   15
+  ],
+  "level_range": [
+   4,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004052",
+  "name": "East Rocky Mountain III",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   11,
+   15
+  ],
+  "level_range": [
+   4,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004053",
+  "name": "East Rocky Mountain IV",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   11,
+   15,
+   20
+  ],
+  "level_range": [
+   1,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004054",
+  "name": "East Rocky Mountain V",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   11,
+   20,
+   30
+  ],
+  "level_range": [
+   4,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004055",
+  "name": "East Rocky Mountain VI",
+  "region": "Victoria Road",
+  "monsters": [
+   11,
+   15,
+   20,
+   30,
+   35
+  ],
+  "level_range": [
+   11,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004056",
+  "name": "East Rocky Mountain VII",
+  "region": "Victoria Road",
+  "monsters": [
+   20,
+   30,
+   40
+  ],
+  "level_range": [
+   23,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004130",
+  "name": "Excavation Site I",
+  "region": "Victoria Road",
+  "monsters": [
+   39,
+   42
+  ],
+  "level_range": [
+   19,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004131",
+  "name": "Excavation Site II",
+  "region": "Victoria Road",
+  "monsters": [
+   39,
+   42,
+   64
+  ],
+  "level_range": [
+   19,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004132",
+  "name": "Excavation Site III",
+  "region": "Victoria Road",
+  "monsters": [
+   42,
+   64
+  ],
+  "level_range": [
+   23,
+   24
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006080",
+  "name": "Forbidden Entrance",
+  "region": "Shallow Passage",
+  "monsters": [
+   21,
+   56,
+   59,
+   60
+  ],
+  "level_range": [
+   24,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001030",
+  "name": "Forest West of Henesys",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_range": [
+   1,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001060",
+  "name": "Forest of Dead Trees I",
+  "region": "El Nath",
+  "monsters": [
+   1058
+  ],
+  "level_range": [
+   57,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001061",
+  "name": "Forest of Dead Trees II",
+  "region": "El Nath",
+  "monsters": [
+   1058
+  ],
+  "level_range": [
+   57,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001062",
+  "name": "Forest of Dead Trees III",
+  "region": "El Nath",
+  "monsters": [
+   1058
+  ],
+  "level_range": [
+   57,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001063",
+  "name": "Forest of Dead Trees IV",
+  "region": "El Nath",
+  "monsters": [
+   1058
+  ],
+  "level_range": [
+   57,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006071",
+  "name": "Forgotten Dungeon Tunnel",
+  "region": "Shallow Passage",
+  "monsters": [
+   31,
+   54,
+   55
+  ],
+  "level_range": [
+   33,
+   40
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006040",
+  "name": "Forgotten Entrance I",
+  "region": "Shallow Passage",
+  "monsters": [
+   55,
+   56,
+   57
+  ],
+  "level_range": [
+   40,
+   43
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006050",
+  "name": "Forgotten Entrance II",
+  "region": "Shallow Passage",
+  "monsters": [
+   35,
+   54,
+   55
+  ],
+  "level_range": [
+   37,
+   40
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006060",
+  "name": "Forgotten Entrance III",
+  "region": "Shallow Passage",
+  "monsters": [
+   31,
+   54,
+   55
+  ],
+  "level_range": [
+   33,
+   40
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000056",
+  "name": "Garden of Darkness I",
+  "region": "Orbis",
+  "monsters": [
+   1078
+  ],
+  "level_range": [
+   73,
+   73
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000057",
+  "name": "Garden of Darkness II",
+  "region": "Orbis",
+  "monsters": [
+   1078
+  ],
+  "level_range": [
+   73,
+   73
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000070",
+  "name": "Garden of Green I",
+  "region": "Orbis",
+  "monsters": [
+   1014
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000071",
+  "name": "Garden of Green II",
+  "region": "Orbis",
+  "monsters": [
+   1054
+  ],
+  "level_range": [
+   53,
+   53
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000052",
+  "name": "Garden of Red I",
+  "region": "Orbis",
+  "monsters": [
+   1012
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000053",
+  "name": "Garden of Red II",
+  "region": "Orbis",
+  "monsters": [
+   1012,
+   1052
+  ],
+  "level_range": [
+   33,
+   53
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000060",
+  "name": "Garden of Yellow I",
+  "region": "Orbis",
+  "monsters": [
+   1013
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000061",
+  "name": "Garden of Yellow II",
+  "region": "Orbis",
+  "monsters": [
+   1013,
+   1053
+  ],
+  "level_range": [
+   33,
+   53
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001103",
+  "name": "Golem's Temple I",
+  "region": "Victoria Road",
+  "monsters": [
+   16,
+   28,
+   35,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001104",
+  "name": "Golem's Temple II",
+  "region": "Victoria Road",
+  "monsters": [
+   16,
+   28,
+   35,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001105",
+  "name": "Golem's Temple III",
+  "region": "Victoria Road",
+  "monsters": [
+   16,
+   28,
+   35,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001106",
+  "name": "Golem's Temple IV",
+  "region": "Victoria Road",
+  "monsters": [
+   16,
+   28,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006022",
+  "name": "Hanging Gardens of Rot",
+  "region": "Hidden Street",
+  "monsters": [
+   54,
+   57,
+   59
+  ],
+  "level_range": [
+   39,
+   47
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001100",
+  "name": "Henesys Dungeon Entrance",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   13,
+   16,
+   24,
+   35,
+   48
+  ],
+  "level_range": [
+   6,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001010",
+  "name": "Henesys Hunting Ground I",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001011",
+  "name": "Henesys Hunting Ground II",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001012",
+  "name": "Henesys Hunting Ground III",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   5,
+   6,
+   7,
+   9,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007040",
+  "name": "Hot Sand",
+  "region": "Florina Road",
+  "monsters": [
+   41,
+   44
+  ],
+  "level_range": [
+   46,
+   49
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001005",
+  "name": "Hunting Ground Middle of the Forest I",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "level_range": [
+   1,
+   4
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001006",
+  "name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005011",
+  "name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon",
+  "monsters": [
+   2,
+   7,
+   12,
+   13,
+   18,
+   31,
+   33
+  ],
+  "level_range": [
+   1,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005012",
+  "name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon",
+  "monsters": [
+   2,
+   7,
+   19,
+   31,
+   35
+  ],
+  "level_range": [
+   1,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001040",
+  "name": "Ice Valley I",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049,
+   1060
+  ],
+  "level_range": [
+   50,
+   59
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001041",
+  "name": "Ice Valley II",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049,
+   1060,
+   1068,
+   1083
+  ],
+  "level_range": [
+   50,
+   78
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001035",
+  "name": "Icy Cold Field",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049,
+   1068
+  ],
+  "level_range": [
+   50,
+   65
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001001",
+  "name": "In a Small Forest",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003010",
+  "name": "Kerning City Construction Site",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   6,
+   9,
+   12,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003050",
+  "name": "Kerning City Middle Forest I",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_range": [
+   2,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003051",
+  "name": "Kerning City Middle Forest II",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003052",
+  "name": "Kerning City Middle Forest III",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "level_range": [
+   1,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003020",
+  "name": "L Forest I",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   24
+  ],
+  "level_range": [
+   2,
+   28
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003030",
+  "name": "L Forest II",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   16,
+   35
+  ],
+  "level_range": [
+   1,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003040",
+  "name": "L Forest III",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   13,
+   16
+  ],
+  "level_range": [
+   1,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004041",
+  "name": "Land of Wild Boar",
+  "region": "Hidden Street",
+  "monsters": [
+   20,
+   22,
+   33,
+   34
+  ],
+  "level_range": [
+   23,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003061",
+  "name": "Line 1 <Area 1>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   14
+  ],
+  "level_range": [
+   15,
+   15
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003063",
+  "name": "Line 1 <Area 2>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   17,
+   32
+  ],
+  "level_range": [
+   20,
+   34
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003064",
+  "name": "Line 1 <Area 3>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   17,
+   32,
+   43
+  ],
+  "level_range": [
+   20,
+   48
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003065",
+  "name": "Line 1 <Area 4>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   43
+  ],
+  "level_range": [
+   48,
+   48
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003066",
+  "name": "Line 2 <Area 1>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   18,
+   32
+  ],
+  "level_range": [
+   21,
+   34
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003067",
+  "name": "Line 2 <Area 2>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   18,
+   32,
+   43
+  ],
+  "level_range": [
+   21,
+   48
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003068",
+  "name": "Line 2 <Area 3>",
+  "region": "Kerning City Subway",
+  "monsters": [
+   43
+  ],
+  "level_range": [
+   48,
+   48
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006150",
+  "name": "Lingering Regret",
+  "region": "Deep Passage",
+  "monsters": [
+   28,
+   58,
+   61
+  ],
+  "level_range": [
+   29,
+   54
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007020",
+  "name": "Lorang Lorang",
+  "region": "Florina Road",
+  "monsters": [
+   35,
+   36
+  ],
+  "level_range": [
+   37,
+   38
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007021",
+  "name": "Lorang Lorang Lorang",
+  "region": "Hidden Street",
+  "monsters": [
+   36,
+   41
+  ],
+  "level_range": [
+   38,
+   46
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010007030",
+  "name": "Lorang and Clang",
+  "region": "Florina Road",
+  "monsters": [
+   36,
+   44
+  ],
+  "level_range": [
+   38,
+   49
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080001100",
+  "name": "Magician's Tree Dungeon",
+  "region": "Hidden Street",
+  "monsters": [
+   800012,
+   800013
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002021",
+  "name": "Monkey Forest I",
+  "region": "Hidden Street",
+  "monsters": [
+   13,
+   35
+  ],
+  "level_range": [
+   14,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002023",
+  "name": "Monkey Forest II",
+  "region": "Victoria Road",
+  "monsters": [
+   35,
+   38
+  ],
+  "level_range": [
+   37,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003095",
+  "name": "Monkey Swamp I",
+  "region": "Hidden Street",
+  "monsters": [
+   18,
+   35
+  ],
+  "level_range": [
+   21,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003096",
+  "name": "Monkey Swamp II",
+  "region": "Hidden Street",
+  "monsters": [
+   18,
+   35,
+   38
+  ],
+  "level_range": [
+   21,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003097",
+  "name": "Monkey Swamp III",
+  "region": "Hidden Street",
+  "monsters": [
+   18,
+   38
+  ],
+  "level_range": [
+   21,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001003",
+  "name": "Mushroom Garden",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   4,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001021",
+  "name": "Mushroom Garden",
+  "region": "Hidden Street",
+  "monsters": [
+   4,
+   5,
+   9
+  ],
+  "level_range": [
+   3,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003081",
+  "name": "Northern Top of Construction Site",
+  "region": "Hidden Street",
+  "monsters": [
+   9,
+   12,
+   16
+  ],
+  "level_range": [
+   8,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000096",
+  "name": "Orbis Tower <10th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1004
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000095",
+  "name": "Orbis Tower <11th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1003
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000094",
+  "name": "Orbis Tower <12th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1003
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000093",
+  "name": "Orbis Tower <13th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1001,
+   1003
+  ],
+  "level_range": [
+   26,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000092",
+  "name": "Orbis Tower <14th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1001
+  ],
+  "level_range": [
+   26,
+   26
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000091",
+  "name": "Orbis Tower <15th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1001
+  ],
+  "level_range": [
+   26,
+   26
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000106",
+  "name": "Orbis Tower <1st Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1021
+  ],
+  "level_range": [
+   35,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000105",
+  "name": "Orbis Tower <2nd Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1015,
+   1021
+  ],
+  "level_range": [
+   33,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000104",
+  "name": "Orbis Tower <3rd Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1015
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000103",
+  "name": "Orbis Tower <4th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1011,
+   1015
+  ],
+  "level_range": [
+   32,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000102",
+  "name": "Orbis Tower <5th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1011
+  ],
+  "level_range": [
+   32,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000101",
+  "name": "Orbis Tower <6th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1001,
+   1004
+  ],
+  "level_range": [
+   26,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000100",
+  "name": "Orbis Tower <7th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1001,
+   1005
+  ],
+  "level_range": [
+   26,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000098",
+  "name": "Orbis Tower <8th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1005,
+   1004
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000097",
+  "name": "Orbis Tower <9th Floor>",
+  "region": "Orbis",
+  "monsters": [
+   1005
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004042",
+  "name": "Over the Wall",
+  "region": "Hidden Street",
+  "monsters": [
+   6,
+   11,
+   15,
+   20
+  ],
+  "level_range": [
+   5,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004057",
+  "name": "Parched Land",
+  "region": "Victoria Road",
+  "monsters": [
+   15,
+   20,
+   33,
+   34,
+   700007
+  ],
+  "level_range": [
+   17,
+   35
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006090",
+  "name": "Perilous Descent I",
+  "region": "Deep Passage",
+  "monsters": [
+   21,
+   34,
+   58
+  ],
+  "level_range": [
+   24,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006100",
+  "name": "Perilous Descent II",
+  "region": "Deep Passage",
+  "monsters": [
+   21,
+   33,
+   58,
+   60
+  ],
+  "level_range": [
+   24,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006110",
+  "name": "Perilous Descent III",
+  "region": "Deep Passage",
+  "monsters": [
+   58,
+   60
+  ],
+  "level_range": [
+   45,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004121",
+  "name": "Perion Dungeon Entrance",
+  "region": "Warning Street",
+  "monsters": [
+   11,
+   20,
+   22,
+   30
+  ],
+  "level_range": [
+   11,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004040",
+  "name": "Perion Street Corner",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   11
+  ],
+  "level_range": [
+   1,
+   11
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "090040001",
+  "name": "Physical Fitness Test <Level 1>",
+  "region": "Hidden Street",
+  "monsters": [
+   90
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "090040004",
+  "name": "Physical Fitness Test <Level 4>",
+  "region": "Hidden Street",
+  "monsters": [
+   90
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001003",
+  "name": "Pig Park",
+  "region": "Hidden Street",
+  "monsters": [
+   24
+  ],
+  "level_range": [
+   28,
+   28
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001004",
+  "name": "Pig Park II",
+  "region": "Hidden Street",
+  "monsters": [
+   24
+  ],
+  "level_range": [
+   28,
+   28
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006160",
+  "name": "Precipice of Darkness",
+  "region": "Deep Passage",
+  "monsters": [
+   21,
+   38,
+   60,
+   62
+  ],
+  "level_range": [
+   24,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006010",
+  "name": "Primeval Forest I",
+  "region": "Shallow Passage",
+  "monsters": [
+   54,
+   57,
+   58
+  ],
+  "level_range": [
+   39,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006020",
+  "name": "Primeval Forest II",
+  "region": "Shallow Passage",
+  "monsters": [
+   56,
+   57,
+   58
+  ],
+  "level_range": [
+   42,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006030",
+  "name": "Primeval Forest III",
+  "region": "Shallow Passage",
+  "monsters": [
+   55,
+   57
+  ],
+  "level_range": [
+   40,
+   43
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004138",
+  "name": "Remains <Cliff>",
+  "region": "Victoria Road",
+  "monsters": [
+   68,
+   69
+  ],
+  "level_range": [
+   63,
+   73
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004134",
+  "name": "Remains <Tomb> I",
+  "region": "Victoria Road",
+  "monsters": [
+   65,
+   66
+  ],
+  "level_range": [
+   44,
+   47
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004135",
+  "name": "Remains <Tomb> II",
+  "region": "Victoria Road",
+  "monsters": [
+   65,
+   66,
+   67
+  ],
+  "level_range": [
+   44,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004136",
+  "name": "Remains <Tomb> III",
+  "region": "Victoria Road",
+  "monsters": [
+   65,
+   66,
+   67
+  ],
+  "level_range": [
+   44,
+   57
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004137",
+  "name": "Remains <Tomb> IV",
+  "region": "Victoria Road",
+  "monsters": [
+   68,
+   69
+  ],
+  "level_range": [
+   63,
+   73
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000010",
+  "name": "Right Around Lith Harbor",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   5,
+   7
+  ],
+  "level_range": [
+   2,
+   6
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004060",
+  "name": "Rocky Road I",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   5,
+   6,
+   11,
+   13
+  ],
+  "level_range": [
+   1,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004070",
+  "name": "Rocky Road II",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   5,
+   6,
+   11,
+   15,
+   20,
+   22
+  ],
+  "level_range": [
+   1,
+   25
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004080",
+  "name": "Rocky Road III",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   15,
+   20,
+   22
+  ],
+  "level_range": [
+   4,
+   25
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005101",
+  "name": "Sanctuary Entrance I",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   52
+  ],
+  "level_range": [
+   40,
+   70
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005102",
+  "name": "Sanctuary Entrance II",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   52
+  ],
+  "level_range": [
+   40,
+   70
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005103",
+  "name": "Sanctuary Entrance III",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   52,
+   53
+  ],
+  "level_range": [
+   40,
+   75
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005104",
+  "name": "Sanctuary Entrance IV",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   52,
+   53
+  ],
+  "level_range": [
+   40,
+   75
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001042",
+  "name": "Sharp Cliff I",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049,
+   1056,
+   1057,
+   1073
+  ],
+  "level_range": [
+   50,
+   68
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001043",
+  "name": "Sharp Cliff II",
+  "region": "El Nath",
+  "monsters": [
+   1056,
+   1057,
+   1066,
+   1073
+  ],
+  "level_range": [
+   56,
+   68
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005050",
+  "name": "Sleepy Dungeon I",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   12,
+   13,
+   18,
+   19,
+   31,
+   35
+  ],
+  "level_range": [
+   6,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005051",
+  "name": "Sleepy Dungeon II",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   13,
+   18,
+   19,
+   20,
+   31,
+   35
+  ],
+  "level_range": [
+   6,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005052",
+  "name": "Sleepy Dungeon III",
+  "region": "Dungeon",
+  "monsters": [
+   18,
+   31,
+   33,
+   35,
+   49
+  ],
+  "level_range": [
+   21,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005053",
+  "name": "Sleepy Dungeon IV",
+  "region": "Dungeon",
+  "monsters": [
+   18,
+   31,
+   33,
+   34,
+   49
+  ],
+  "level_range": [
+   21,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005054",
+  "name": "Sleepy Dungeon V",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   18,
+   31,
+   33,
+   34,
+   35,
+   49
+  ],
+  "level_range": [
+   6,
+   58
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001014",
+  "name": "Snail Field of Flowers",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001004",
+  "name": "Snail Garden",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   5
+  ],
+  "level_range": [
+   1,
+   4
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000000040",
+  "name": "Snail Hunting Ground I",
+  "region": "Maple Road",
+  "monsters": [
+   2
+  ],
+  "level_range": [
+   1,
+   1
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000000041",
+  "name": "Snail Hunting Ground II",
+  "region": "Maple Road",
+  "monsters": [
+   2,
+   3
+  ],
+  "level_range": [
+   1,
+   2
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000000042",
+  "name": "Snail Hunting Ground III",
+  "region": "Maple Road",
+  "monsters": [
+   2,
+   3,
+   5
+  ],
+  "level_range": [
+   1,
+   4
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001020",
+  "name": "Snowy Hill",
+  "region": "El Nath",
+  "monsters": [
+   1011,
+   1021
+  ],
+  "level_range": [
+   32,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006121",
+  "name": "Someone Else's Grave",
+  "region": "Hidden Street",
+  "monsters": [
+   21,
+   27,
+   62,
+   700003
+  ],
+  "level_range": [
+   24,
+   60
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001005",
+  "name": "Someone Else's House",
+  "region": "Hidden Street",
+  "monsters": [
+   24,
+   26,
+   700000
+  ],
+  "level_range": [
+   28,
+   40
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000054",
+  "name": "Stairway to the Sky I",
+  "region": "Orbis",
+  "monsters": [
+   1052,
+   1054,
+   1053
+  ],
+  "level_range": [
+   53,
+   53
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000055",
+  "name": "Stairway to the Sky II",
+  "region": "Orbis",
+  "monsters": [
+   1078
+  ],
+  "level_range": [
+   73,
+   73
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000081",
+  "name": "Strolling Path",
+  "region": "Orbis",
+  "monsters": [
+   1019,
+   1036
+  ],
+  "level_range": [
+   35,
+   42
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000086",
+  "name": "Strolling Path II",
+  "region": "Orbis",
+  "monsters": [
+   1042,
+   1045
+  ],
+  "level_range": [
+   45,
+   47
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003070",
+  "name": "Sunset Sky",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   6,
+   9,
+   11,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005010",
+  "name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon",
+  "monsters": [
+   7,
+   11,
+   12,
+   13,
+   18,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001081",
+  "name": "The Blue Mushroom Forest",
+  "region": "Hidden Street",
+  "monsters": [
+   3,
+   5,
+   7,
+   16
+  ],
+  "level_range": [
+   2,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001101",
+  "name": "The Breathing Rock",
+  "region": "Hidden Street",
+  "monsters": [
+   16,
+   28,
+   35,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004111",
+  "name": "The Burnt Land I",
+  "region": "Warning Street",
+  "monsters": [
+   20,
+   30
+  ],
+  "level_range": [
+   23,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004112",
+  "name": "The Burnt Land II",
+  "region": "Warning Street",
+  "monsters": [
+   20,
+   30
+  ],
+  "level_range": [
+   23,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004113",
+  "name": "The Burnt Land III",
+  "region": "Warning Street",
+  "monsters": [
+   20,
+   30
+  ],
+  "level_range": [
+   23,
+   32
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004114",
+  "name": "The Burnt Land IV",
+  "region": "Warning Street",
+  "monsters": [
+   20,
+   30,
+   35
+  ],
+  "level_range": [
+   23,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004115",
+  "name": "The Burnt Land V",
+  "region": "Warning Street",
+  "monsters": [
+   20,
+   30,
+   35
+  ],
+  "level_range": [
+   23,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005071",
+  "name": "The Cave of Evil Eye I",
+  "region": "Dungeon",
+  "monsters": [
+   23,
+   34
+  ],
+  "level_range": [
+   27,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005072",
+  "name": "The Cave of Evil Eye II",
+  "region": "Dungeon",
+  "monsters": [
+   23,
+   34
+  ],
+  "level_range": [
+   27,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005073",
+  "name": "The Cave of Evil Eye III",
+  "region": "Dungeon",
+  "monsters": [
+   23,
+   34
+  ],
+  "level_range": [
+   27,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005074",
+  "name": "The Cave of Evil Eye IV",
+  "region": "Dungeon",
+  "monsters": [
+   23,
+   34
+  ],
+  "level_range": [
+   27,
+   35
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001071",
+  "name": "The Cave of Trial I",
+  "region": "El Nath",
+  "monsters": [
+   1039,
+   1050,
+   1077
+  ],
+  "level_range": [
+   43,
+   72
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001072",
+  "name": "The Cave of Trial II",
+  "region": "El Nath",
+  "monsters": [
+   1039,
+   1077
+  ],
+  "level_range": [
+   43,
+   72
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001074",
+  "name": "The Cave of Trial III",
+  "region": "El Nath",
+  "monsters": [
+   1039,
+   1050,
+   1077,
+   1090
+  ],
+  "level_range": [
+   43,
+   90
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001034",
+  "name": "The Crown-Flyer",
+  "region": "Hidden Street",
+  "monsters": [
+   1048,
+   1062
+  ],
+  "level_range": [
+   50,
+   60
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005105",
+  "name": "The Cursed Sanctuary",
+  "region": "Dungeon",
+  "monsters": [
+   700001
+  ],
+  "level_range": [
+   80,
+   80
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005044",
+  "name": "The Deep Forest of Patience <Step 5>",
+  "region": "Hidden Street",
+  "monsters": [
+   90,
+   91
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006070",
+  "name": "The End of Fleeting Light",
+  "region": "Shallow Passage",
+  "monsters": [
+   54,
+   57,
+   59,
+   60
+  ],
+  "level_range": [
+   39,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001102",
+  "name": "The Entrance of Golem's Temple",
+  "region": "Victoria Road",
+  "monsters": [
+   16,
+   28,
+   48
+  ],
+  "level_range": [
+   19,
+   56
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006072",
+  "name": "The Faded Canopy",
+  "region": "Shallow Passage",
+  "monsters": [
+   54,
+   55,
+   58
+  ],
+  "level_range": [
+   39,
+   45
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001020",
+  "name": "The Field East of Amherst",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002010",
+  "name": "The Field South of Ellinia",
+  "region": "Victoria Road",
+  "monsters": [
+   6,
+   7,
+   11,
+   13
+  ],
+  "level_range": [
+   5,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002050",
+  "name": "The Field Up North of Ellinia",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   6,
+   7
+  ],
+  "level_range": [
+   1,
+   6
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001000",
+  "name": "The Field West of Amherst",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001080",
+  "name": "The Forest East of Henesys",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   16
+  ],
+  "level_range": [
+   1,
+   19
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002070",
+  "name": "The Forest North of Ellinia",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   6,
+   7,
+   15
+  ],
+  "level_range": [
+   1,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002030",
+  "name": "The Forest South of Ellinia",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   6,
+   7,
+   13,
+   15
+  ],
+  "level_range": [
+   1,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002025",
+  "name": "The Forest of Evil I",
+  "region": "Hidden Street",
+  "monsters": [
+   38,
+   47
+  ],
+  "level_range": [
+   41,
+   55
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002026",
+  "name": "The Forest of Evil II",
+  "region": "Hidden Street",
+  "monsters": [
+   38,
+   47
+  ],
+  "level_range": [
+   41,
+   55
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002043",
+  "name": "The Forest of Patience <Step 4>",
+  "region": "Hidden Street",
+  "monsters": [
+   90
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002020",
+  "name": "The Forest of Wisdom",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   7,
+   13
+  ],
+  "level_range": [
+   1,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005078",
+  "name": "The Grave of Mushmom",
+  "region": "Dungeon",
+  "monsters": [
+   21,
+   34,
+   700002
+  ],
+  "level_range": [
+   24,
+   55
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001060",
+  "name": "The Hill East of Henesys",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "level_range": [
+   2,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004091",
+  "name": "The Land of Wild Boar II",
+  "region": "Hidden Street",
+  "monsters": [
+   11,
+   15,
+   20,
+   22
+  ],
+  "level_range": [
+   11,
+   25
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003110",
+  "name": "The Murky Swamp I",
+  "region": "Hidden Street",
+  "monsters": [
+   18,
+   29
+  ],
+  "level_range": [
+   21,
+   31
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003111",
+  "name": "The Murky Swamp II",
+  "region": "Hidden Street",
+  "monsters": [
+   18,
+   29
+  ],
+  "level_range": [
+   21,
+   31
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001070",
+  "name": "The Passage",
+  "region": "El Nath",
+  "monsters": [
+   1032
+  ],
+  "level_range": [
+   41,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000021",
+  "name": "The Pig Beach",
+  "region": "Hidden Street",
+  "monsters": [
+   3,
+   5,
+   8,
+   10,
+   24
+  ],
+  "level_range": [
+   2,
+   28
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001070",
+  "name": "The Rain-Forest East of Henesys",
+  "region": "Victoria Road",
+  "monsters": [
+   8,
+   10
+  ],
+  "level_range": [
+   7,
+   10
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020000051",
+  "name": "The Road to Garden of 3 Colors",
+  "region": "Orbis",
+  "monsters": [
+   1012,
+   1014,
+   1013
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001090",
+  "name": "The Road to the Dungeon",
+  "region": "Warning Street",
+  "monsters": [
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   16,
+   24
+  ],
+  "level_range": [
+   2,
+   28
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003090",
+  "name": "The Swamp of Despair I",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   18,
+   19,
+   29
+  ],
+  "level_range": [
+   6,
+   31
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003091",
+  "name": "The Swamp of Despair II",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   18,
+   19,
+   29
+  ],
+  "level_range": [
+   6,
+   31
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003092",
+  "name": "The Swamp of Despair III",
+  "region": "Warning Street",
+  "monsters": [
+   7,
+   18,
+   29
+  ],
+  "level_range": [
+   6,
+   31
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002060",
+  "name": "The Tree That Grew I",
+  "region": "Victoria Road",
+  "monsters": [
+   6,
+   7,
+   11
+  ],
+  "level_range": [
+   5,
+   11
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002061",
+  "name": "The Tree That Grew II",
+  "region": "Victoria Road",
+  "monsters": [
+   6,
+   7,
+   11
+  ],
+  "level_range": [
+   5,
+   11
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002062",
+  "name": "The Tree That Grew III",
+  "region": "Victoria Road",
+  "monsters": [
+   6,
+   11,
+   13
+  ],
+  "level_range": [
+   5,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005076",
+  "name": "The Tunnel That Lost Light I",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   45
+  ],
+  "level_range": [
+   40,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005077",
+  "name": "The Tunnel That Lost Light II",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   45,
+   51
+  ],
+  "level_range": [
+   40,
+   62
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010006031",
+  "name": "The Valley of Death",
+  "region": "Hidden Street",
+  "monsters": [
+   21,
+   33,
+   38,
+   59
+  ],
+  "level_range": [
+   24,
+   47
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000011",
+  "name": "Thicket Around the Beach I",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "level_range": [
+   1,
+   6
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000012",
+  "name": "Thicket Around the Beach II",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   7,
+   8,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010000013",
+  "name": "Thicket Around the Beach III",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   9,
+   700004
+  ],
+  "level_range": [
+   1,
+   20
+  ],
+  "has_boss": true,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080001200",
+  "name": "Thief's Construction Site",
+  "region": "Hidden Street",
+  "monsters": [
+   800015,
+   800014
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "000001021",
+  "name": "Tomato Field",
+  "region": "Rainbow Street",
+  "monsters": [
+   2,
+   3,
+   5,
+   9
+  ],
+  "level_range": [
+   1,
+   8
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010003062",
+  "name": "Transfer Area",
+  "region": "Kerning City Subway",
+  "monsters": [
+   17
+  ],
+  "level_range": [
+   20,
+   20
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002072",
+  "name": "Tree Dungeon, Forest Up North I",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002073",
+  "name": "Tree Dungeon, Forest Up North II",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002074",
+  "name": "Tree Dungeon, Forest Up North III",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002075",
+  "name": "Tree Dungeon, Forest Up North IV",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13
+  ],
+  "level_range": [
+   6,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002083",
+  "name": "Tree Dungeon, Forest Up North IX",
+  "region": "Victoria Road",
+  "monsters": [
+   31
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002076",
+  "name": "Tree Dungeon, Forest Up North V",
+  "region": "Victoria Road",
+  "monsters": [
+   7,
+   13,
+   19
+  ],
+  "level_range": [
+   6,
+   22
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002080",
+  "name": "Tree Dungeon, Forest Up North VI",
+  "region": "Victoria Road",
+  "monsters": [
+   27,
+   31
+  ],
+  "level_range": [
+   29,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002081",
+  "name": "Tree Dungeon, Forest Up North VII",
+  "region": "Victoria Road",
+  "monsters": [
+   27,
+   31,
+   37
+  ],
+  "level_range": [
+   29,
+   40
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002082",
+  "name": "Tree Dungeon, Forest Up North VIII",
+  "region": "Victoria Road",
+  "monsters": [
+   31
+  ],
+  "level_range": [
+   33,
+   33
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002022",
+  "name": "Tree Dungeon, Monkey Forest I",
+  "region": "Victoria Road",
+  "monsters": [
+   31,
+   38
+  ],
+  "level_range": [
+   33,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010002024",
+  "name": "Tree Dungeon, Monkey Forest II",
+  "region": "Hidden Street",
+  "monsters": [
+   31,
+   38
+  ],
+  "level_range": [
+   33,
+   41
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010001082",
+  "name": "Utah's Pig Farm",
+  "region": "Hidden Street",
+  "monsters": [
+   92
+  ],
+  "level_range": [
+   200,
+   200
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "080001300",
+  "name": "Warrior's Rocky Mountain",
+  "region": "Hidden Street",
+  "monsters": [
+   800016,
+   800017
+  ],
+  "level_range": [
+   30,
+   30
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001030",
+  "name": "Watch Out for Icy Path I",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1049
+  ],
+  "level_range": [
+   50,
+   50
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001031",
+  "name": "Watch Out for Icy Path II",
+  "region": "El Nath",
+  "monsters": [
+   1048,
+   1055
+  ],
+  "level_range": [
+   50,
+   55
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004030",
+  "name": "West Domain of Perion",
+  "region": "Victoria Road",
+  "monsters": [
+   2,
+   3,
+   5,
+   6,
+   11,
+   13
+  ],
+  "level_range": [
+   1,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004020",
+  "name": "West Rocky Mountain I",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   15
+  ],
+  "level_range": [
+   4,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004021",
+  "name": "West Rocky Mountain II",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   11,
+   15
+  ],
+  "level_range": [
+   4,
+   17
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004022",
+  "name": "West Rocky Mountain III",
+  "region": "Victoria Road",
+  "monsters": [
+   5,
+   6,
+   11,
+   13,
+   15,
+   20
+  ],
+  "level_range": [
+   4,
+   23
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004023",
+  "name": "West Rocky Mountain IV",
+  "region": "Victoria Road",
+  "monsters": [
+   15,
+   20,
+   22,
+   35
+  ],
+  "level_range": [
+   17,
+   37
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010004010",
+  "name": "West Street Corner of Perion",
+  "region": "Victoria Road",
+  "monsters": [
+   3,
+   6,
+   11,
+   13
+  ],
+  "level_range": [
+   2,
+   14
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "010005091",
+  "name": "Wild Kargo's Area",
+  "region": "Dungeon",
+  "monsters": [
+   37,
+   51
+  ],
+  "level_range": [
+   40,
+   62
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001050",
+  "name": "Wolf Territory I",
+  "region": "El Nath",
+  "monsters": [
+   1055,
+   1060,
+   1080
+  ],
+  "level_range": [
+   55,
+   75
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001051",
+  "name": "Wolf Territory II",
+  "region": "El Nath",
+  "monsters": [
+   1055,
+   1060,
+   1080
+  ],
+  "level_range": [
+   55,
+   75
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001053",
+  "name": "Wolf Territory III",
+  "region": "El Nath",
+  "monsters": [
+   1060,
+   1084
+  ],
+  "level_range": [
+   59,
+   80
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001054",
+  "name": "Wolf Territory IV",
+  "region": "El Nath",
+  "monsters": [
+   1060,
+   1084
+  ],
+  "level_range": [
+   59,
+   80
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ },
+ {
+  "id": "020001055",
+  "name": "Wolf Territory V",
+  "region": "El Nath",
+  "monsters": [
+   1060,
+   1084
+  ],
+  "level_range": [
+   59,
+   80
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "MeowDB / NiaDB",
+  "updated_at": "2026-12-03"
+ }
+]

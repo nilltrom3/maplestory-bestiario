@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MapleStory Clásico – Guía de Monstruos · By Nilltrom</title>
+<meta name="description" content="Guía completa de monstruos de MapleStory Classic World: drops con tasa de referencia, mapas, bosses y calculadora de farmeo. By Nilltrom.">
+<meta name="theme-color" content="#0a1440">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icon-192.png">
+<style>
+:root{
+  --navy:#081233; --navy2:#0a1440; --blue:#123a8f; --blue2:#1c56d6;
+  --sky:#39a7ff; --gold:#ffcf3f; --gold2:#f5a623; --white:#fff;
+  --card:#10215c; --card2:#16307f; --line:#2e56c4; --txt:#eef3ff;
+  --muted:#a9bcf2; --panel:#f4f8ff; --ink:#12224d;
+  --r-comun:#9e9e9e; --r-poco:#43c465; --r-raro:#3f8cff; --r-muy:#a55eea; --r-ext:#f5b301;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{margin:0; padding:0; overflow-x:hidden}
+body{background:var(--navy); color:var(--txt);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; min-height:100vh}
+/* ---------- Encabezado escénico ---------- */
+.hero{position:relative; overflow:hidden; text-align:center; padding:20px 12px 14px;
+  background:
+    radial-gradient(120px 60px at 12% 30%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
+    radial-gradient(160px 80px at 88% 22%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
+    linear-gradient(180deg,#57b6ff 0%, #2f7fe0 46%, #1c56d6 70%, #123a8f 100%)}
+.hero::after{content:""; position:absolute; left:0; right:0; bottom:0; height:26px;
+  background:
+    radial-gradient(60px 26px at 8% 100%, #2e9e4f 98%, transparent),
+    radial-gradient(90px 30px at 30% 100%, #37b45c 98%, transparent),
+    radial-gradient(90px 30px at 62% 100%, #2e9e4f 98%, transparent),
+    radial-gradient(70px 26px at 88% 100%, #37b45c 98%, transparent);
+  opacity:.9}
+.hero h1{margin:0; font-size:30px; font-weight:900; color:#fff; letter-spacing:.5px;
+  text-shadow:0 2px 0 #0a2a6b, 0 4px 10px rgba(0,0,0,.45)}
+.hero h1 .red{color:#ff5252}
+.hero .ribbon{display:inline-block; margin-top:2px; background:linear-gradient(180deg,#ff6b5e,#e0332b);
+  color:#fff; font-weight:800; font-size:14px; padding:2px 16px; border-radius:4px;
+  box-shadow:0 2px 6px rgba(0,0,0,.35); transform:rotate(-1.5deg)}
+.hero h2{margin:6px 0 0; font-size:21px; font-weight:800; color:#fff;
+  text-shadow:0 2px 0 #0a2a6b, 0 3px 8px rgba(0,0,0,.4)}
+.byline{margin-top:8px; font-size:19px; font-weight:900; color:var(--gold);
+  text-shadow:0 1px 0 #7a5200, 0 0 14px rgba(255,207,63,.55); letter-spacing:.6px}
+.byline .crown{font-size:15px; vertical-align:2px}
+.hero .tools{position:absolute; top:10px; right:10px; display:flex; gap:6px; z-index:2}
+.hbtn{background:rgba(8,18,51,.75); color:#fff; border:1px solid var(--line);
+  border-radius:10px; padding:7px 10px; font-size:13px; font-weight:700; cursor:pointer}
+/* ---------- Tabs ---------- */
+nav.tabs{position:sticky; top:0; z-index:30; display:flex; gap:6px; padding:8px;
+  background:rgba(8,18,51,.96); border-bottom:2px solid var(--blue)}
+nav.tabs button{flex:1; border:2px solid var(--line); background:var(--card); color:var(--txt);
+  border-radius:12px; padding:10px 2px; font-size:14.5px; font-weight:800; cursor:pointer;
+  transition:all .18s ease}
+nav.tabs button.on{background:linear-gradient(180deg,#ffd94d,#f5a623); color:#3a2700;
+  border-color:#ffe89a; box-shadow:0 0 12px rgba(255,207,63,.45)}
+main{padding:10px; max-width:1180px; margin:0 auto}
+.view{display:none; animation:fade .22s ease}
+.view.on{display:block}
+@keyframes fade{from{opacity:0; transform:translateY(4px)} to{opacity:1; transform:none}}
+/* ---------- Controles ---------- */
+.controls{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px}
+.controls input[type=search], .controls select{background:var(--card); color:var(--txt);
+  border:1.5px solid var(--line); border-radius:10px; padding:10px; font-size:15px; outline:none}
+.controls input[type=search]{flex:1 1 180px}
+.controls select{flex:0 1 auto; max-width:48%}
+.controls input:focus, .controls select:focus{border-color:var(--gold)}
+.count{color:var(--muted); font-size:13px; margin:0 2px 8px}
+/* ---------- Lista de monstruos ---------- */
+.layout{display:block}
+.mlist{display:flex; flex-direction:column; gap:7px}
+.mrow{display:flex; align-items:center; gap:11px; background:linear-gradient(180deg,var(--card2),var(--card));
+  border:1.5px solid var(--line); border-radius:14px; padding:8px 12px 8px 8px; cursor:pointer;
+  transition:all .15s ease; text-align:left; width:100%; color:var(--txt)}
+.mrow:hover{border-color:var(--sky)}
+.mrow.sel{border-color:var(--gold); box-shadow:0 0 0 1.5px var(--gold), 0 0 16px rgba(255,207,63,.35)}
+.mrow img{width:52px; height:52px; object-fit:contain; flex:0 0 auto}
+.mrow .nm{font-size:16.5px; font-weight:800; line-height:1.15}
+.mrow .lv{color:var(--muted); font-size:13px; font-weight:600}
+.mrow .cls{margin-left:auto; font-size:10.5px; font-weight:800; padding:2px 8px; border-radius:999px;
+  background:#27408f; color:#cfe0ff; text-transform:uppercase; letter-spacing:.4px}
+.mrow .cls.boss{background:#7a1f1f; color:#ffd7d7}
+.mrow .cls.especial{background:#5b3a8f; color:#e7dbff}
+.mrow .chev{color:var(--muted); font-size:20px; margin-left:6px}
+/* ---------- Detalle ---------- */
+#detailPanel{display:none}
+.dcard{background:linear-gradient(180deg,var(--card2),var(--card)); border:1.5px solid var(--line);
+  border-radius:16px; padding:14px}
+.dhero{display:flex; gap:14px; align-items:center}
+.dhero .big{width:118px; height:118px; object-fit:contain; flex:0 0 auto;
+  filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.dhero h3{margin:0; font-size:25px; font-weight:900}
+.lvbadge{display:inline-block; background:linear-gradient(180deg,#ffd94d,#f5a623); color:#3a2700;
+  font-weight:900; border-radius:8px; padding:2px 10px; font-size:14px; margin-left:6px; vertical-align:3px}
+.favbtn{margin-left:auto; background:none; border:none; font-size:27px; cursor:pointer; color:#5f74b8;
+  transition:transform .15s}
+.favbtn.on{color:var(--gold); transform:scale(1.12)}
+.statgrid{display:grid; grid-template-columns:repeat(4,1fr); gap:7px; margin:13px 0}
+.stat{background:rgba(8,18,51,.55); border:1px solid var(--line); border-radius:11px;
+  padding:8px 2px; text-align:center}
+.stat b{display:block; font-size:15.5px}
+.stat span{font-size:10.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.4px}
+.elemline{font-size:14px; margin:4px 0 0}
+.dtabs{display:flex; gap:6px; margin:14px 0 10px}
+.dtabs button{flex:1; padding:9px 2px; border-radius:10px; border:1.5px solid var(--line);
+  background:var(--card); color:var(--txt); font-weight:800; font-size:14px; cursor:pointer; transition:all .15s}
+.dtabs button.on{background:linear-gradient(180deg,#ffd94d,#f5a623); color:#3a2700; border-color:#ffe89a}
+table.drops{width:100%; border-collapse:collapse; background:var(--panel); color:var(--ink);
+  border-radius:12px; overflow:hidden; font-size:13.5px}
+table.drops th{background:#dbe7ff; text-align:left; padding:8px; font-size:12px;
+  text-transform:uppercase; letter-spacing:.4px; color:#33509e}
+table.drops td{padding:7px 8px; border-top:1px solid #d5e0f5; vertical-align:middle}
+table.drops img{width:27px; height:27px; object-fit:contain; vertical-align:middle; margin-right:7px}
+.rdot{display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; vertical-align:1px}
+.rate{font-weight:800; white-space:nowrap}
+.rate small{display:block; font-weight:500; color:#5a6c9e; font-size:11px}
+select.sortsel{background:var(--card); color:var(--txt); border:1.5px solid var(--line);
+  border-radius:9px; padding:7px; font-size:13.5px}
+.bar{height:9px; background:#d5e0f5; border-radius:99px; overflow:hidden; margin-top:4px}
+.bar i{display:block; height:100%; background:linear-gradient(90deg,var(--sky),var(--blue2))}
+.tag{display:inline-block; background:#27408f; color:#cfe0ff; border-radius:999px;
+  padding:2px 9px; font-size:12px; margin:2px 3px 2px 0}
+.maplink{display:flex; justify-content:space-between; align-items:center; width:100%; text-align:left;
+  background:rgba(8,18,51,.55); border:1px solid var(--line); color:var(--txt); border-radius:11px;
+  padding:10px 12px; margin-bottom:6px; font-size:14.5px; cursor:pointer}
+.maplink small{color:var(--muted)}
+.note{background:#2a2410; border:1px solid #6b5518; color:#ffd97a; border-radius:11px;
+  padding:10px 12px; font-size:12.5px; line-height:1.5; margin-top:12px}
+.mut{color:var(--muted)} .small{font-size:12.5px}
+input[type=number], input[type=text]{background:var(--card); color:var(--txt);
+  border:1.5px solid var(--line); border-radius:9px; padding:9px; font-size:15px}
+.btn{background:linear-gradient(180deg,#ffd94d,#f5a623); color:#3a2700; border:none;
+  border-radius:10px; padding:10px 14px; font-weight:900; font-size:14.5px; cursor:pointer}
+.btn.blue{background:linear-gradient(180deg,#3f8cff,#1c56d6); color:#fff}
+.btn.ghost{background:var(--card); color:var(--txt); border:1.5px solid var(--line)}
+.calc-out{background:rgba(8,18,51,.55); border:1px solid var(--line); border-radius:12px;
+  padding:12px; margin-top:10px; font-size:14.5px; line-height:1.65}
+/* ---------- Mapas ---------- */
+.mapgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:9px}
+.mapcard{background:linear-gradient(180deg,var(--card2),var(--card)); border:1.5px solid var(--line);
+  border-radius:14px; padding:12px; cursor:pointer; transition:all .15s}
+.mapcard:hover{border-color:var(--sky)}
+.mapcard b{font-size:15px; display:block; line-height:1.3}
+.mapcard .rg{color:var(--sky); font-size:12px; font-weight:700}
+.mapcard .mt{color:var(--muted); font-size:12.5px; margin-top:5px; line-height:1.5}
+.bossflag{color:#ff9c9c; font-weight:800}
+/* ---------- Modal móvil ---------- */
+#overlay{position:fixed; inset:0; z-index:50; background:var(--navy); overflow-y:auto; display:none}
+#overlay.open{display:block; animation:fade .2s ease}
+#overlay .bar{position:sticky; top:0; background:rgba(8,18,51,.97); padding:10px;
+  border-bottom:2px solid var(--blue); display:flex; gap:8px; align-items:center; z-index:2}
+#overlay .body{padding:10px; max-width:760px; margin:0 auto}
+footer{padding:20px 14px 30px; text-align:center; color:var(--muted); font-size:12px; line-height:1.6}
+footer .byline{font-size:17px}
+.empty{color:var(--muted); text-align:center; padding:30px 8px; font-size:15px}
+.timerow{display:flex; flex-wrap:wrap; gap:6px; align-items:center; background:rgba(8,18,51,.55);
+  border:1px solid var(--line); border-radius:11px; padding:9px 11px; margin-bottom:6px; font-size:14px}
+.win{color:var(--good, #7be495); font-weight:800}
+/* ---------- Escritorio: dos columnas ---------- */
+@media (min-width:900px){
+  .layout{display:grid; grid-template-columns:400px 1fr; gap:14px; align-items:start}
+  #detailPanel{display:block; position:sticky; top:64px}
+  #detailPanel .placeholder{color:var(--muted); text-align:center; padding:50px 10px;
+    border:1.5px dashed var(--line); border-radius:16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="tools">
+    <button class="hbtn" id="langBtn">EN</button>
+    <button class="hbtn" id="adminBtn">⚙️</button>
+  </div>
+  <h1>MapleStory <span class="red">Clásico</span></h1>
+  <span class="ribbon" data-i="ribbon">Guía de Monstruos</span>
+  <div class="byline"><span class="crown">👑</span> By Nilltrom <span class="crown">👑</span></div>
+</header>
+
+<nav class="tabs">
+  <button data-view="monsters" class="on" data-i="tab_monsters">Monstruos</button>
+  <button data-view="maps" data-i="tab_maps">Mapas</button>
+  <button data-view="drops" data-i="tab_drops">Drops</button>
+  <button data-view="favs" data-i="tab_favs">Favoritos</button>
+</nav>
+
+<main>
+  <!-- ============ MONSTRUOS ============ -->
+  <section class="view on" id="view-monsters">
+    <div class="controls">
+      <input type="search" id="mq" data-i-ph="search_monster" placeholder="Buscar monstruo, ítem o mapa…">
+      <select id="mregion"><option value="" data-i="all_regions">Todas las regiones</option></select>
+      <select id="mclass">
+        <option value="" data-i="all_classes">Toda clase</option>
+        <option value="normal">Normal</option>
+        <option value="especial">Especial</option>
+        <option value="boss">Boss</option>
+      </select>
+      <select id="mlevel">
+        <option value="0-999" data-i="all_levels">Todos los niveles</option>
+        <option value="1-10">Nv. 1–10</option><option value="11-20">Nv. 11–20</option>
+        <option value="21-30">Nv. 21–30</option><option value="31-40">Nv. 31–40</option>
+        <option value="41-50">Nv. 41–50</option><option value="51-999">Nv. 51+</option>
+      </select>
+      <select id="msort">
+        <option value="level" data-i="sort_level">Orden: Nivel</option>
+        <option value="name" data-i="sort_name">Orden: Nombre</option>
+        <option value="exp" data-i="sort_exp">Orden: EXP</option>
+        <option value="hp" data-i="sort_hp">Orden: HP</option>
+      </select>
+    </div>
+    <p class="count" id="mcount"></p>
+    <div class="layout">
+      <div class="mlist" id="mlist"></div>
+      <div id="detailPanel"><div class="placeholder" data-i="pick_monster">Toca un monstruo para ver su detalle aquí.</div></div>
+    </div>
+  </section>
+
+  <!-- ============ MAPAS ============ -->
+  <section class="view" id="view-maps">
+    <div class="controls">
+      <input type="search" id="mapq" data-i-ph="search_map" placeholder="Buscar mapa o región…">
+      <select id="mapregion"><option value="" data-i="all_regions">Todas las regiones</option></select>
+    </div>
+    <p class="count" id="mapcount"></p>
+    <div class="mapgrid" id="mapgrid"></div>
+  </section>
+
+  <!-- ============ DROPS (búsqueda inversa + calculadora) ============ -->
+  <section class="view" id="view-drops">
+    <div class="controls">
+      <input type="search" id="iq" data-i-ph="search_item" placeholder="Buscar ítem… (ej. Ilbi, scroll, potion)">
+      <select id="icat">
+        <option value="" data-i="all_cats">Todas las categorías</option>
+      </select>
+    </div>
+    <p class="count" id="icount"></p>
+    <div id="iresults"></div>
+    <div id="idetail"></div>
+    <div class="dcard" style="margin-top:14px">
+      <h3 style="margin:2px 0 8px" data-i="calc_title">🧮 Calculadora de farmeo</h3>
+      <p class="small mut" data-i="calc_help">Elige un ítem en la búsqueda de arriba para cargar su probabilidad. Las probabilidades son de referencia: la calculadora estima, nunca garantiza un drop.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:7px; align-items:center">
+        <label class="small"><span data-i="calc_item">Ítem</span>:
+          <select id="calcItem" class="sortsel" style="max-width:230px"></select></label>
+        <label class="small"><span data-i="calc_kpm">Muertes/min</span>:
+          <input type="number" id="calcKpm" value="30" min="1" style="width:74px"></label>
+        <label class="small"><span data-i="calc_hours">Horas</span>:
+          <input type="number" id="calcHours" value="1" min="0.1" step="0.1" style="width:64px"></label>
+        <button class="btn" id="calcBtn" data-i="calc_go">Calcular</button>
+      </div>
+      <div class="calc-out" id="calcOut" style="display:none"></div>
+    </div>
+  </section>
+
+  <!-- ============ FAVORITOS ============ -->
+  <section class="view" id="view-favs">
+    <div id="favlist"></div>
+    <div class="dcard" style="margin-top:14px">
+      <h3 style="margin:2px 0 8px" data-i="admin_title">⚙️ Datos de la app (local)</h3>
+      <p class="small mut" data-i="admin_help">Exporta o importa los datos del bestiario en este dispositivo. El panel de administración con servidor y cuentas llega en una fase posterior; esto es la edición local honesta: lo importado se guarda solo en tu navegador.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:7px">
+        <button class="btn blue" id="expJson" data-i="exp_json">Exportar JSON</button>
+        <button class="btn blue" id="expCsv" data-i="exp_csv">Exportar CSV (drops)</button>
+        <label class="btn ghost" style="cursor:pointer"><span data-i="imp_json">Importar JSON</span>
+          <input type="file" id="impFile" accept=".json,application/json" style="display:none"></label>
+        <button class="btn ghost" id="resetData" data-i="reset_data">Restaurar datos originales</button>
+      </div>
+      <p class="small mut" id="dataInfo"></p>
+    </div>
+  </section>
+</main>
+
+<div id="overlay"><div class="bar">
+  <button class="btn ghost" id="ovBack">← <span data-i="back">Volver</span></button>
+  <strong id="ovTitle"></strong>
+</div><div class="body" id="ovBody"></div></div>
+
+<footer>
+  <div class="byline"><span class="crown">👑</span> By Nilltrom <span class="crown">👑</span></div>
+  <p data-i="foot_fan">Proyecto independiente de un fan, sin afiliación con Nexon. MapleStory es marca de Nexon.</p>
+  <p data-i="foot_src">Fuentes: MeowDB / NiaDB y maplestory-classic.com. Las tasas de drop son de referencia (OSMLib): las tasas exactas de Classic no son públicas.</p>
+  <p>Creado por Nilltrom</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+ "generated_at": "2026-12-03T18:01:21.607071+00:00",
+ "sources": [
+  {
+   "name": "MeowDB / NiaDB",
+   "url": "https://meowdb.com/msclassic/",
+   "used_for": "monstruos, stats, mapas, drops de referencia OSMLib, respawn de bosses"
+  },
+  {
+   "name": "maplestory-classic.com",
+   "url": "https://maplestory-classic.com/monsters",
+   "used_for": "drops observados en Classic (sin tasa) y precios Free Market vía Maple Precios"
+  }
+ ],
+ "honesty": "Las tasas exactas de drop de Classic no son públicas: todas las tasas mostradas son de referencia (OSMLib). Lo no confirmado se muestra como «Sin confirmar» / «No disponible»."
+}

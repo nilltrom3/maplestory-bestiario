@@ -1,0 +1,5528 @@
+[
+ {
+  "monster_id": 2,
+  "map_id": "000000040",
+  "map_name": "Snail Hunting Ground I",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000000041",
+  "map_name": "Snail Hunting Ground II",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000000042",
+  "map_name": "Snail Hunting Ground III",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010000011",
+  "map_name": "Thicket Around the Beach I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010002030",
+  "map_name": "The Forest South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001002",
+  "map_name": "Dangerous Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001005",
+  "map_name": "Hunting Ground Middle of the Forest I",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001001",
+  "map_name": "In a Small Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001004",
+  "map_name": "Snail Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004053",
+  "map_name": "East Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001006",
+  "map_name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010002050",
+  "map_name": "The Field Up North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001021",
+  "map_name": "Tomato Field",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010000012",
+  "map_name": "Thicket Around the Beach II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010002070",
+  "map_name": "The Forest North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004060",
+  "map_name": "Rocky Road I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001000",
+  "map_name": "The Field West of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001003",
+  "map_name": "Mushroom Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001014",
+  "map_name": "Snail Field of Flowers",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004040",
+  "map_name": "Perion Street Corner",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "000001020",
+  "map_name": "The Field East of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010002020",
+  "map_name": "The Forest of Wisdom",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010005012",
+  "map_name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 2,
+  "map_id": "010005090",
+  "map_name": "Drake's Meal Table",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1,
+  "map_id": "000000030",
+  "map_name": "East Entrance to Mushroom Town",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000000042",
+  "map_name": "Snail Hunting Ground III",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000010",
+  "map_name": "Right Around Lith Harbor",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001004",
+  "map_name": "Snail Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000000050",
+  "map_name": "A Split Road",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001006",
+  "map_name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000000041",
+  "map_name": "Snail Hunting Ground II",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001000",
+  "map_name": "The Field West of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001005",
+  "map_name": "Hunting Ground Middle of the Forest I",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000011",
+  "map_name": "Thicket Around the Beach I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001020",
+  "map_name": "The Field East of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001014",
+  "map_name": "Snail Field of Flowers",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004010",
+  "map_name": "West Street Corner of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004050",
+  "map_name": "East Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001021",
+  "map_name": "Tomato Field",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003010",
+  "map_name": "Kerning City Construction Site",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001001",
+  "map_name": "In a Small Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001081",
+  "map_name": "The Blue Mushroom Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003070",
+  "map_name": "Sunset Sky",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "000001002",
+  "map_name": "Dangerous Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000021",
+  "map_name": "The Pig Beach",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004040",
+  "map_name": "Perion Street Corner",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 3,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000001003",
+  "map_name": "Mushroom Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000001000",
+  "map_name": "The Field West of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000000050",
+  "map_name": "A Split Road",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000001001",
+  "map_name": "In a Small Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000001005",
+  "map_name": "Hunting Ground Middle of the Forest I",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001021",
+  "map_name": "Mushroom Garden",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "000001006",
+  "map_name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 4,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001000",
+  "map_name": "The Field West of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004020",
+  "map_name": "West Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004050",
+  "map_name": "East Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000011",
+  "map_name": "Thicket Around the Beach I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001014",
+  "map_name": "Snail Field of Flowers",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001020",
+  "map_name": "The Field East of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000010",
+  "map_name": "Right Around Lith Harbor",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004021",
+  "map_name": "West Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000000050",
+  "map_name": "A Split Road",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001004",
+  "map_name": "Snail Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004060",
+  "map_name": "Rocky Road I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001021",
+  "map_name": "Mushroom Garden",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004051",
+  "map_name": "East Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001005",
+  "map_name": "Hunting Ground Middle of the Forest I",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004052",
+  "map_name": "East Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004080",
+  "map_name": "Rocky Road III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004040",
+  "map_name": "Perion Street Corner",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001006",
+  "map_name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001001",
+  "map_name": "In a Small Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001002",
+  "map_name": "Dangerous Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004054",
+  "map_name": "East Rocky Mountain V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000001021",
+  "map_name": "Tomato Field",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000021",
+  "map_name": "The Pig Beach",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "000000042",
+  "map_name": "Snail Hunting Ground III",
+  "region": "Maple Road"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010001081",
+  "map_name": "The Blue Mushroom Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 5,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002061",
+  "map_name": "The Tree That Grew II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002010",
+  "map_name": "The Field South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002062",
+  "map_name": "The Tree That Grew III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004020",
+  "map_name": "West Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010003010",
+  "map_name": "Kerning City Construction Site",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004010",
+  "map_name": "West Street Corner of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002070",
+  "map_name": "The Forest North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004021",
+  "map_name": "West Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002030",
+  "map_name": "The Forest South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004051",
+  "map_name": "East Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010003070",
+  "map_name": "Sunset Sky",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004040",
+  "map_name": "Perion Street Corner",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004060",
+  "map_name": "Rocky Road I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004050",
+  "map_name": "East Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002050",
+  "map_name": "The Field Up North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010000011",
+  "map_name": "Thicket Around the Beach I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010002060",
+  "map_name": "The Tree That Grew I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004052",
+  "map_name": "East Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004042",
+  "map_name": "Over the Wall",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 6,
+  "map_id": "010004080",
+  "map_name": "Rocky Road III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002061",
+  "map_name": "The Tree That Grew II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002070",
+  "map_name": "The Forest North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002020",
+  "map_name": "The Forest of Wisdom",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002030",
+  "map_name": "The Forest South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002060",
+  "map_name": "The Tree That Grew I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002031",
+  "map_name": "Dungeon, Southern Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002010",
+  "map_name": "The Field South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002050",
+  "map_name": "The Field Up North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002072",
+  "map_name": "Tree Dungeon, Forest Up North I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002076",
+  "map_name": "Tree Dungeon, Forest Up North V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002075",
+  "map_name": "Tree Dungeon, Forest Up North IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005030",
+  "map_name": "Damp Tree-Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010000012",
+  "map_name": "Thicket Around the Beach II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002074",
+  "map_name": "Tree Dungeon, Forest Up North III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010000010",
+  "map_name": "Right Around Lith Harbor",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010000011",
+  "map_name": "Thicket Around the Beach I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002032",
+  "map_name": "Dungeon, Southern Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002033",
+  "map_name": "Dungeon, Southern Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003090",
+  "map_name": "The Swamp of Despair I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003094",
+  "map_name": "Dangerous Croko II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001081",
+  "map_name": "The Blue Mushroom Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002027",
+  "map_name": "Downstairs at the Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003092",
+  "map_name": "The Swamp of Despair III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003093",
+  "map_name": "Dangerous Croko I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010003091",
+  "map_name": "The Swamp of Despair II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002034",
+  "map_name": "Dungeon, Southern Forest IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010002073",
+  "map_name": "Tree Dungeon, Forest Up North II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005012",
+  "map_name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 7,
+  "map_id": "010005031",
+  "map_name": "Damp Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010000012",
+  "map_name": "Thicket Around the Beach II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010000021",
+  "map_name": "The Pig Beach",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001070",
+  "map_name": "The Rain-Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 8,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001021",
+  "map_name": "Mushroom Garden",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001002",
+  "map_name": "Dangerous Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001020",
+  "map_name": "The Field East of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010000012",
+  "map_name": "Thicket Around the Beach II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003010",
+  "map_name": "Kerning City Construction Site",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003070",
+  "map_name": "Sunset Sky",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001006",
+  "map_name": "Hunting Ground Middle of the Forest II",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001014",
+  "map_name": "Snail Field of Flowers",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001002",
+  "map_name": "An Empty House",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003081",
+  "map_name": "Northern Top of Construction Site",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001000",
+  "map_name": "The Field West of Amherst",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001003",
+  "map_name": "Mushroom Garden",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003011",
+  "map_name": "Caution Falling Down",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001001",
+  "map_name": "In a Small Forest",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "000001021",
+  "map_name": "Tomato Field",
+  "region": "Rainbow Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 9,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001020",
+  "map_name": "A Hill West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010000021",
+  "map_name": "The Pig Beach",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010000020",
+  "map_name": "3-Way Road-Split",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010000022",
+  "map_name": "Beach Hunting Ground",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003050",
+  "map_name": "Kerning City Middle Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001070",
+  "map_name": "The Rain-Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001060",
+  "map_name": "The Hill East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 10,
+  "map_id": "010001030",
+  "map_name": "Forest West of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004053",
+  "map_name": "East Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004054",
+  "map_name": "East Rocky Mountain V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004010",
+  "map_name": "West Street Corner of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004052",
+  "map_name": "East Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010002010",
+  "map_name": "The Field South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010002062",
+  "map_name": "The Tree That Grew III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004050",
+  "map_name": "East Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010002061",
+  "map_name": "The Tree That Grew II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004040",
+  "map_name": "Perion Street Corner",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010002060",
+  "map_name": "The Tree That Grew I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004021",
+  "map_name": "West Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004120",
+  "map_name": "Deep Valley III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004121",
+  "map_name": "Perion Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010003070",
+  "map_name": "Sunset Sky",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004110",
+  "map_name": "Deep Valley II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004042",
+  "map_name": "Over the Wall",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004055",
+  "map_name": "East Rocky Mountain VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004060",
+  "map_name": "Rocky Road I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010004091",
+  "map_name": "The Land of Wild Boar II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 11,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010005030",
+  "map_name": "Damp Tree-Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010005031",
+  "map_name": "Damp Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010003011",
+  "map_name": "Caution Falling Down",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010003081",
+  "map_name": "Northern Top of Construction Site",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010003010",
+  "map_name": "Kerning City Construction Site",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 12,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002075",
+  "map_name": "Tree Dungeon, Forest Up North IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002020",
+  "map_name": "The Forest of Wisdom",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002032",
+  "map_name": "Dungeon, Southern Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002033",
+  "map_name": "Dungeon, Southern Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002074",
+  "map_name": "Tree Dungeon, Forest Up North III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002073",
+  "map_name": "Tree Dungeon, Forest Up North II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010004030",
+  "map_name": "West Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010001012",
+  "map_name": "Henesys Hunting Ground III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002076",
+  "map_name": "Tree Dungeon, Forest Up North V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002027",
+  "map_name": "Downstairs at the Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "080000500",
+  "map_name": "1st Accompaniment <Bonus>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002021",
+  "map_name": "Monkey Forest I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002034",
+  "map_name": "Dungeon, Southern Forest IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002010",
+  "map_name": "The Field South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002062",
+  "map_name": "The Tree That Grew III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003070",
+  "map_name": "Sunset Sky",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010004060",
+  "map_name": "Rocky Road I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010001010",
+  "map_name": "Henesys Hunting Ground I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010004010",
+  "map_name": "West Street Corner of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010001011",
+  "map_name": "Henesys Hunting Ground II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010002030",
+  "map_name": "The Forest South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003010",
+  "map_name": "Kerning City Construction Site",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003051",
+  "map_name": "Kerning City Middle Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010003052",
+  "map_name": "Kerning City Middle Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 13,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 14,
+  "map_id": "010003061",
+  "map_name": "Line 1 <Area 1>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 14,
+  "map_id": "010003102",
+  "map_name": "B1 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010002070",
+  "map_name": "The Forest North of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004051",
+  "map_name": "East Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004052",
+  "map_name": "East Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004120",
+  "map_name": "Deep Valley III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004042",
+  "map_name": "Over the Wall",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004110",
+  "map_name": "Deep Valley II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004021",
+  "map_name": "West Rocky Mountain II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004053",
+  "map_name": "East Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004091",
+  "map_name": "The Land of Wild Boar II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004057",
+  "map_name": "Parched Land",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004020",
+  "map_name": "West Rocky Mountain I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004055",
+  "map_name": "East Rocky Mountain VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004080",
+  "map_name": "Rocky Road III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010002030",
+  "map_name": "The Forest South of Ellinia",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004023",
+  "map_name": "West Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 15,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001081",
+  "map_name": "The Blue Mushroom Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001101",
+  "map_name": "The Breathing Rock",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001102",
+  "map_name": "The Entrance of Golem's Temple",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001103",
+  "map_name": "Golem's Temple I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001106",
+  "map_name": "Golem's Temple IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001105",
+  "map_name": "Golem's Temple III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001104",
+  "map_name": "Golem's Temple II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010003040",
+  "map_name": "L Forest III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010003011",
+  "map_name": "Caution Falling Down",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010003081",
+  "map_name": "Northern Top of Construction Site",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010001080",
+  "map_name": "The Forest East of Henesys",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010002034",
+  "map_name": "Dungeon, Southern Forest IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 16,
+  "map_id": "010003080",
+  "map_name": "Construction Site North of Kerning City",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 39,
+  "map_id": "010004130",
+  "map_name": "Excavation Site I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 39,
+  "map_id": "010004131",
+  "map_name": "Excavation Site II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 700004,
+  "map_id": "010000013",
+  "map_name": "Thicket Around the Beach III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 17,
+  "map_id": "010003062",
+  "map_name": "Transfer Area",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 17,
+  "map_id": "010005065",
+  "map_name": "Dangerous Steam",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 17,
+  "map_id": "010005064",
+  "map_name": "Dark Cave",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 17,
+  "map_id": "010003063",
+  "map_name": "Line 1 <Area 2>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 17,
+  "map_id": "010003064",
+  "map_name": "Line 1 <Area 3>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003093",
+  "map_name": "Dangerous Croko I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003094",
+  "map_name": "Dangerous Croko II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003092",
+  "map_name": "The Swamp of Despair III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003067",
+  "map_name": "Line 2 <Area 2>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003091",
+  "map_name": "The Swamp of Despair II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003110",
+  "map_name": "The Murky Swamp I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003066",
+  "map_name": "Line 2 <Area 1>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003111",
+  "map_name": "The Murky Swamp II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003097",
+  "map_name": "Monkey Swamp III",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005031",
+  "map_name": "Damp Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003090",
+  "map_name": "The Swamp of Despair I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005030",
+  "map_name": "Damp Tree-Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005052",
+  "map_name": "Sleepy Dungeon III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003095",
+  "map_name": "Monkey Swamp I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010003096",
+  "map_name": "Monkey Swamp II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005053",
+  "map_name": "Sleepy Dungeon IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 18,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 800000,
+  "map_id": "080000000",
+  "map_name": "1st Accompaniment <1st Stage>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005063",
+  "map_name": "Ant Tunnel IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005062",
+  "map_name": "Ant Tunnel III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "080000500",
+  "map_name": "1st Accompaniment <Bonus>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010003091",
+  "map_name": "The Swamp of Despair II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002027",
+  "map_name": "Downstairs at the Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002074",
+  "map_name": "Tree Dungeon, Forest Up North III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005012",
+  "map_name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005066",
+  "map_name": "Deep Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002073",
+  "map_name": "Tree Dungeon, Forest Up North II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002076",
+  "map_name": "Tree Dungeon, Forest Up North V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005060",
+  "map_name": "Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005061",
+  "map_name": "Ant Tunnel II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002072",
+  "map_name": "Tree Dungeon, Forest Up North I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010002034",
+  "map_name": "Dungeon, Southern Forest IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005010",
+  "map_name": "Swampy Land in a Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005064",
+  "map_name": "Dark Cave",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005067",
+  "map_name": "Deep Ant Tunnel II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005065",
+  "map_name": "Dangerous Steam",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005070",
+  "map_name": "Ant Tunnel Park",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010003090",
+  "map_name": "The Swamp of Despair I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 19,
+  "map_id": "010005075",
+  "map_name": "Drake Hunting Ground",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004054",
+  "map_name": "East Rocky Mountain V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004053",
+  "map_name": "East Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004055",
+  "map_name": "East Rocky Mountain VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004056",
+  "map_name": "East Rocky Mountain VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004121",
+  "map_name": "Perion Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004023",
+  "map_name": "West Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004113",
+  "map_name": "The Burnt Land III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004112",
+  "map_name": "The Burnt Land II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004080",
+  "map_name": "Rocky Road III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004120",
+  "map_name": "Deep Valley III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004090",
+  "map_name": "East Domain of Perion",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004114",
+  "map_name": "The Burnt Land IV",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004115",
+  "map_name": "The Burnt Land V",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004022",
+  "map_name": "West Rocky Mountain III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004041",
+  "map_name": "Land of Wild Boar",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004111",
+  "map_name": "The Burnt Land I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010005030",
+  "map_name": "Damp Tree-Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004042",
+  "map_name": "Over the Wall",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004110",
+  "map_name": "Deep Valley II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004057",
+  "map_name": "Parched Land",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010004091",
+  "map_name": "The Land of Wild Boar II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 20,
+  "map_id": "010005020",
+  "map_name": "Deep Forest",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 42,
+  "map_id": "010004131",
+  "map_name": "Excavation Site II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 42,
+  "map_id": "010004130",
+  "map_name": "Excavation Site I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 42,
+  "map_id": "010004132",
+  "map_name": "Excavation Site III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 64,
+  "map_id": "010004132",
+  "map_name": "Excavation Site III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 64,
+  "map_id": "010004131",
+  "map_name": "Excavation Site II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005062",
+  "map_name": "Ant Tunnel III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005061",
+  "map_name": "Ant Tunnel II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005066",
+  "map_name": "Deep Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005063",
+  "map_name": "Ant Tunnel IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005070",
+  "map_name": "Ant Tunnel Park",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005078",
+  "map_name": "The Grave of Mushmom",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005060",
+  "map_name": "Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005067",
+  "map_name": "Deep Ant Tunnel II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005064",
+  "map_name": "Dark Cave",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006090",
+  "map_name": "Perilous Descent I",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010005065",
+  "map_name": "Dangerous Steam",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006031",
+  "map_name": "The Valley of Death",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006160",
+  "map_name": "Precipice of Darkness",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006100",
+  "map_name": "Perilous Descent II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006080",
+  "map_name": "Forbidden Entrance",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 21,
+  "map_id": "010006121",
+  "map_name": "Someone Else's Grave",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800001,
+  "map_id": "080000400",
+  "map_name": "1st Accompaniment <Last Stage>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004091",
+  "map_name": "The Land of Wild Boar II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004041",
+  "map_name": "Land of Wild Boar",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004023",
+  "map_name": "West Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004121",
+  "map_name": "Perion Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004080",
+  "map_name": "Rocky Road III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004120",
+  "map_name": "Deep Valley III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004110",
+  "map_name": "Deep Valley II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 22,
+  "map_id": "010004070",
+  "map_name": "Rocky Road II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 1001,
+  "map_id": "020000092",
+  "map_name": "Orbis Tower <14th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1001,
+  "map_id": "020000091",
+  "map_name": "Orbis Tower <15th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1001,
+  "map_id": "020000093",
+  "map_name": "Orbis Tower <13th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1001,
+  "map_id": "020000101",
+  "map_name": "Orbis Tower <6th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1001,
+  "map_id": "020000100",
+  "map_name": "Orbis Tower <7th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005073",
+  "map_name": "The Cave of Evil Eye III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005072",
+  "map_name": "The Cave of Evil Eye II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005070",
+  "map_name": "Ant Tunnel Park",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005074",
+  "map_name": "The Cave of Evil Eye IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005066",
+  "map_name": "Deep Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005071",
+  "map_name": "The Cave of Evil Eye I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010005067",
+  "map_name": "Deep Ant Tunnel II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 23,
+  "map_id": "010006120",
+  "map_name": "Decayed Tunnel I",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010001004",
+  "map_name": "Pig Park II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010001003",
+  "map_name": "Pig Park",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010001005",
+  "map_name": "Someone Else's House",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010001090",
+  "map_name": "The Road to the Dungeon",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010000021",
+  "map_name": "The Pig Beach",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 24,
+  "map_id": "010003020",
+  "map_name": "L Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 800002,
+  "map_id": "080000400",
+  "map_name": "1st Accompaniment <Last Stage>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 25,
+  "map_id": "020000084",
+  "map_name": "Cloud Park IV",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 25,
+  "map_id": "020000088",
+  "map_name": "Cloud Park VI",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 26,
+  "map_id": "010006161",
+  "map_name": "Dilapidated Tomb",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 26,
+  "map_id": "010001005",
+  "map_name": "Someone Else's House",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 27,
+  "map_id": "010002080",
+  "map_name": "Tree Dungeon, Forest Up North VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 27,
+  "map_id": "010002081",
+  "map_name": "Tree Dungeon, Forest Up North VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 27,
+  "map_id": "010006121",
+  "map_name": "Someone Else's Grave",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010006150",
+  "map_name": "Lingering Regret",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001102",
+  "map_name": "The Entrance of Golem's Temple",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001101",
+  "map_name": "The Breathing Rock",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001103",
+  "map_name": "Golem's Temple I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001104",
+  "map_name": "Golem's Temple II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001105",
+  "map_name": "Golem's Temple III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 28,
+  "map_id": "010001106",
+  "map_name": "Golem's Temple IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 800015,
+  "map_id": "080001200",
+  "map_name": "Thief's Construction Site",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800014,
+  "map_id": "080001200",
+  "map_name": "Thief's Construction Site",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800012,
+  "map_id": "080001100",
+  "map_name": "Magician's Tree Dungeon",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800010,
+  "map_id": "080001000",
+  "map_name": "Ant Tunnel For Bowman",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800016,
+  "map_id": "080001300",
+  "map_name": "Warrior's Rocky Mountain",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1005,
+  "map_id": "020000097",
+  "map_name": "Orbis Tower <9th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1005,
+  "map_id": "020000098",
+  "map_name": "Orbis Tower <8th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1005,
+  "map_id": "020000100",
+  "map_name": "Orbis Tower <7th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 800013,
+  "map_id": "080001100",
+  "map_name": "Magician's Tree Dungeon",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1004,
+  "map_id": "020000096",
+  "map_name": "Orbis Tower <10th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1004,
+  "map_id": "020000098",
+  "map_name": "Orbis Tower <8th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1004,
+  "map_id": "020000101",
+  "map_name": "Orbis Tower <6th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 800017,
+  "map_id": "080001300",
+  "map_name": "Warrior's Rocky Mountain",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1003,
+  "map_id": "020000094",
+  "map_name": "Orbis Tower <12th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1003,
+  "map_id": "020000095",
+  "map_name": "Orbis Tower <11th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1003,
+  "map_id": "020000093",
+  "map_name": "Orbis Tower <13th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 800011,
+  "map_id": "080001000",
+  "map_name": "Ant Tunnel For Bowman",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003090",
+  "map_name": "The Swamp of Despair I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003091",
+  "map_name": "The Swamp of Despair II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003092",
+  "map_name": "The Swamp of Despair III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003110",
+  "map_name": "The Murky Swamp I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003093",
+  "map_name": "Dangerous Croko I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 29,
+  "map_id": "010003111",
+  "map_name": "The Murky Swamp II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004115",
+  "map_name": "The Burnt Land V",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004113",
+  "map_name": "The Burnt Land III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004101",
+  "map_name": "Dangerous Valley",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004114",
+  "map_name": "The Burnt Land IV",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004056",
+  "map_name": "East Rocky Mountain VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004112",
+  "map_name": "The Burnt Land II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004111",
+  "map_name": "The Burnt Land I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004055",
+  "map_name": "East Rocky Mountain VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004120",
+  "map_name": "Deep Valley III",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004121",
+  "map_name": "Perion Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004102",
+  "map_name": "Dangerous Valley II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004110",
+  "map_name": "Deep Valley II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004054",
+  "map_name": "East Rocky Mountain V",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 30,
+  "map_id": "010004100",
+  "map_name": "Deep Valley I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 800003,
+  "map_id": "080000400",
+  "map_name": "1st Accompaniment <Last Stage>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1011,
+  "map_id": "020001020",
+  "map_name": "Snowy Hill",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1011,
+  "map_id": "020000102",
+  "map_name": "Orbis Tower <5th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1011,
+  "map_id": "020000103",
+  "map_name": "Orbis Tower <4th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002083",
+  "map_name": "Tree Dungeon, Forest Up North IX",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005012",
+  "map_name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005052",
+  "map_name": "Sleepy Dungeon III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002082",
+  "map_name": "Tree Dungeon, Forest Up North VIII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002080",
+  "map_name": "Tree Dungeon, Forest Up North VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005053",
+  "map_name": "Sleepy Dungeon IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002081",
+  "map_name": "Tree Dungeon, Forest Up North VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010006060",
+  "map_name": "Forgotten Entrance III",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002022",
+  "map_name": "Tree Dungeon, Monkey Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010002024",
+  "map_name": "Tree Dungeon, Monkey Forest II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010006071",
+  "map_name": "Forgotten Dungeon Tunnel",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 31,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1015,
+  "map_id": "020000104",
+  "map_name": "Orbis Tower <3rd Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1015,
+  "map_id": "020000103",
+  "map_name": "Orbis Tower <4th Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1015,
+  "map_id": "020000105",
+  "map_name": "Orbis Tower <2nd Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1012,
+  "map_id": "020000052",
+  "map_name": "Garden of Red I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1012,
+  "map_id": "020000051",
+  "map_name": "The Road to Garden of 3 Colors",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1012,
+  "map_id": "020000053",
+  "map_name": "Garden of Red II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1014,
+  "map_id": "020000070",
+  "map_name": "Garden of Green I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1014,
+  "map_id": "020000051",
+  "map_name": "The Road to Garden of 3 Colors",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1013,
+  "map_id": "020000060",
+  "map_name": "Garden of Yellow I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1013,
+  "map_id": "020000061",
+  "map_name": "Garden of Yellow II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1013,
+  "map_id": "020000051",
+  "map_name": "The Road to Garden of 3 Colors",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 32,
+  "map_id": "010003066",
+  "map_name": "Line 2 <Area 1>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 32,
+  "map_id": "010003063",
+  "map_name": "Line 1 <Area 2>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 32,
+  "map_id": "010003067",
+  "map_name": "Line 2 <Area 2>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 32,
+  "map_id": "010003064",
+  "map_name": "Line 1 <Area 3>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 32,
+  "map_id": "010003105",
+  "map_name": "B2 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010004041",
+  "map_name": "Land of Wild Boar",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010005053",
+  "map_name": "Sleepy Dungeon IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010006031",
+  "map_name": "The Valley of Death",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010006162",
+  "map_name": "Another Sanctuary",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010006100",
+  "map_name": "Perilous Descent II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010003105",
+  "map_name": "B2 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010003109",
+  "map_name": "B3 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010004057",
+  "map_name": "Parched Land",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010005011",
+  "map_name": "Hunting Ground in the Deep Forest I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 33,
+  "map_id": "010005052",
+  "map_name": "Sleepy Dungeon III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010004041",
+  "map_name": "Land of Wild Boar",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005053",
+  "map_name": "Sleepy Dungeon IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010006090",
+  "map_name": "Perilous Descent I",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005066",
+  "map_name": "Deep Ant Tunnel I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005071",
+  "map_name": "The Cave of Evil Eye I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005072",
+  "map_name": "The Cave of Evil Eye II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005073",
+  "map_name": "The Cave of Evil Eye III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005074",
+  "map_name": "The Cave of Evil Eye IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005075",
+  "map_name": "Drake Hunting Ground",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010005078",
+  "map_name": "The Grave of Mushmom",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010006130",
+  "map_name": "Decayed Tunnel II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010003109",
+  "map_name": "B3 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 34,
+  "map_id": "010004057",
+  "map_name": "Parched Land",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 1021,
+  "map_id": "020000105",
+  "map_name": "Orbis Tower <2nd Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1021,
+  "map_id": "020000106",
+  "map_name": "Orbis Tower <1st Floor>",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1021,
+  "map_id": "020001020",
+  "map_name": "Snowy Hill",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000050",
+  "map_name": "Cloud Park I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000080",
+  "map_name": "Cloud Park II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000082",
+  "map_name": "Cloud Park III",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000084",
+  "map_name": "Cloud Park IV",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000081",
+  "map_name": "Strolling Path",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1019,
+  "map_id": "020000083",
+  "map_name": "Disposed Flower Garden",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 700007,
+  "map_id": "010004057",
+  "map_name": "Parched Land",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010003095",
+  "map_name": "Monkey Swamp I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010007010",
+  "map_name": "A Look-Out Shed Around the Beach",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010005012",
+  "map_name": "Hunting Ground in the Deep Forest II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010002021",
+  "map_name": "Monkey Forest I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010004114",
+  "map_name": "The Burnt Land IV",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010004115",
+  "map_name": "The Burnt Land V",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010005052",
+  "map_name": "Sleepy Dungeon III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010002023",
+  "map_name": "Monkey Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010003096",
+  "map_name": "Monkey Swamp II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010005051",
+  "map_name": "Sleepy Dungeon II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010001105",
+  "map_name": "Golem's Temple III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010001101",
+  "map_name": "The Breathing Rock",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010006050",
+  "map_name": "Forgotten Entrance II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010007020",
+  "map_name": "Lorang Lorang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010001103",
+  "map_name": "Golem's Temple I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010001104",
+  "map_name": "Golem's Temple II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010002027",
+  "map_name": "Downstairs at the Forest",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010004023",
+  "map_name": "West Rocky Mountain IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010004055",
+  "map_name": "East Rocky Mountain VI",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010005050",
+  "map_name": "Sleepy Dungeon I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 35,
+  "map_id": "010003030",
+  "map_name": "L Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 36,
+  "map_id": "010007010",
+  "map_name": "A Look-Out Shed Around the Beach",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 36,
+  "map_id": "010007020",
+  "map_name": "Lorang Lorang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 36,
+  "map_id": "010007030",
+  "map_name": "Lorang and Clang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 36,
+  "map_id": "010007021",
+  "map_name": "Lorang Lorang Lorang",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 36,
+  "map_id": "010007031",
+  "map_name": "Clang and Lorang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006022",
+  "map_name": "Hanging Gardens of Rot",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006060",
+  "map_name": "Forgotten Entrance III",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006050",
+  "map_name": "Forgotten Entrance II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006071",
+  "map_name": "Forgotten Dungeon Tunnel",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006072",
+  "map_name": "The Faded Canopy",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006010",
+  "map_name": "Primeval Forest I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 54,
+  "map_id": "010006070",
+  "map_name": "The End of Fleeting Light",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005076",
+  "map_name": "The Tunnel That Lost Light I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005077",
+  "map_name": "The Tunnel That Lost Light II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005100",
+  "map_name": "Another Path",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005090",
+  "map_name": "Drake's Meal Table",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005091",
+  "map_name": "Wild Kargo's Area",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005102",
+  "map_name": "Sanctuary Entrance II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005101",
+  "map_name": "Sanctuary Entrance I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005103",
+  "map_name": "Sanctuary Entrance III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010005104",
+  "map_name": "Sanctuary Entrance IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 37,
+  "map_id": "010002081",
+  "map_name": "Tree Dungeon, Forest Up North VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 700000,
+  "map_id": "010001005",
+  "map_name": "Someone Else's House",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006050",
+  "map_name": "Forgotten Entrance II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006060",
+  "map_name": "Forgotten Entrance III",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006071",
+  "map_name": "Forgotten Dungeon Tunnel",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006072",
+  "map_name": "The Faded Canopy",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006040",
+  "map_name": "Forgotten Entrance I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 55,
+  "map_id": "010006030",
+  "map_name": "Primeval Forest III",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 1032,
+  "map_id": "020001067",
+  "map_name": "Dead Mine IV",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1032,
+  "map_id": "020001070",
+  "map_name": "The Passage",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1032,
+  "map_id": "020001065",
+  "map_name": "Dead Mine II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1032,
+  "map_id": "020001066",
+  "map_name": "Dead Mine III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1032,
+  "map_id": "020001064",
+  "map_name": "Dead Mine I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010003097",
+  "map_name": "Monkey Swamp III",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010002022",
+  "map_name": "Tree Dungeon, Monkey Forest I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010002024",
+  "map_name": "Tree Dungeon, Monkey Forest II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010002023",
+  "map_name": "Monkey Forest II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010002026",
+  "map_name": "The Forest of Evil II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010003096",
+  "map_name": "Monkey Swamp II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010002025",
+  "map_name": "The Forest of Evil I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010006031",
+  "map_name": "The Valley of Death",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010006130",
+  "map_name": "Decayed Tunnel II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 38,
+  "map_id": "010006160",
+  "map_name": "Precipice of Darkness",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006020",
+  "map_name": "Primeval Forest II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006040",
+  "map_name": "Forgotten Entrance I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006130",
+  "map_name": "Decayed Tunnel II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006080",
+  "map_name": "Forbidden Entrance",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006140",
+  "map_name": "Decayed Tunnel III",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 56,
+  "map_id": "010006162",
+  "map_name": "Another Sanctuary",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 1036,
+  "map_id": "020000083",
+  "map_name": "Disposed Flower Garden",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1036,
+  "map_id": "020000081",
+  "map_name": "Strolling Path",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1036,
+  "map_id": "020000080",
+  "map_name": "Cloud Park II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006022",
+  "map_name": "Hanging Gardens of Rot",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006040",
+  "map_name": "Forgotten Entrance I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006010",
+  "map_name": "Primeval Forest I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006030",
+  "map_name": "Primeval Forest III",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006070",
+  "map_name": "The End of Fleeting Light",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 57,
+  "map_id": "010006020",
+  "map_name": "Primeval Forest II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 1039,
+  "map_id": "020001073",
+  "map_name": "Cave Within the Cave",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1039,
+  "map_id": "020001071",
+  "map_name": "The Cave of Trial I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1039,
+  "map_id": "020001074",
+  "map_name": "The Cave of Trial III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1039,
+  "map_id": "020001072",
+  "map_name": "The Cave of Trial II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 65,
+  "map_id": "010004134",
+  "map_name": "Remains <Tomb> I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 65,
+  "map_id": "010004135",
+  "map_name": "Remains <Tomb> II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 65,
+  "map_id": "010004136",
+  "map_name": "Remains <Tomb> III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 40,
+  "map_id": "010004056",
+  "map_name": "East Rocky Mountain VII",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 40,
+  "map_id": "010004101",
+  "map_name": "Dangerous Valley",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 40,
+  "map_id": "010004102",
+  "map_name": "Dangerous Valley II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006150",
+  "map_name": "Lingering Regret",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006090",
+  "map_name": "Perilous Descent I",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006072",
+  "map_name": "The Faded Canopy",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006100",
+  "map_name": "Perilous Descent II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006020",
+  "map_name": "Primeval Forest II",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006010",
+  "map_name": "Primeval Forest I",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 58,
+  "map_id": "010006110",
+  "map_name": "Perilous Descent III",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000084",
+  "map_name": "Cloud Park IV",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000088",
+  "map_name": "Cloud Park VI",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000082",
+  "map_name": "Cloud Park III",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000087",
+  "map_name": "Cloud Park V",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000086",
+  "map_name": "Strolling Path II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1042,
+  "map_id": "020000083",
+  "map_name": "Disposed Flower Garden",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 41,
+  "map_id": "010007040",
+  "map_name": "Hot Sand",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 41,
+  "map_id": "010007021",
+  "map_name": "Lorang Lorang Lorang",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 41,
+  "map_id": "010007031",
+  "map_name": "Clang and Lorang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 1045,
+  "map_id": "020000086",
+  "map_name": "Strolling Path II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 66,
+  "map_id": "010004136",
+  "map_name": "Remains <Tomb> III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 66,
+  "map_id": "010004135",
+  "map_name": "Remains <Tomb> II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 66,
+  "map_id": "010004134",
+  "map_name": "Remains <Tomb> I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006022",
+  "map_name": "Hanging Gardens of Rot",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006080",
+  "map_name": "Forbidden Entrance",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006070",
+  "map_name": "The End of Fleeting Light",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006130",
+  "map_name": "Decayed Tunnel II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006031",
+  "map_name": "The Valley of Death",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 59,
+  "map_id": "010006140",
+  "map_name": "Decayed Tunnel III",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 700006,
+  "map_id": "010003112",
+  "map_name": "Cabin of the Forsaken",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 43,
+  "map_id": "010003068",
+  "map_name": "Line 2 <Area 3>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 43,
+  "map_id": "010003065",
+  "map_name": "Line 1 <Area 4>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 43,
+  "map_id": "010003067",
+  "map_name": "Line 2 <Area 2>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 43,
+  "map_id": "010003064",
+  "map_name": "Line 1 <Area 3>",
+  "region": "Kerning City Subway"
+ },
+ {
+  "monster_id": 43,
+  "map_id": "010003109",
+  "map_name": "B3 <Subway Depot>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 44,
+  "map_id": "010007030",
+  "map_name": "Lorang and Clang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 44,
+  "map_id": "010007031",
+  "map_name": "Clang and Lorang",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 44,
+  "map_id": "010007040",
+  "map_name": "Hot Sand",
+  "region": "Florina Road"
+ },
+ {
+  "monster_id": 45,
+  "map_id": "010005090",
+  "map_name": "Drake's Meal Table",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 45,
+  "map_id": "010005076",
+  "map_name": "The Tunnel That Lost Light I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 45,
+  "map_id": "010005075",
+  "map_name": "Drake Hunting Ground",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 45,
+  "map_id": "010005077",
+  "map_name": "The Tunnel That Lost Light II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006080",
+  "map_name": "Forbidden Entrance",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006100",
+  "map_name": "Perilous Descent II",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006120",
+  "map_name": "Decayed Tunnel I",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006110",
+  "map_name": "Perilous Descent III",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006160",
+  "map_name": "Precipice of Darkness",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 60,
+  "map_id": "010006070",
+  "map_name": "The End of Fleeting Light",
+  "region": "Shallow Passage"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001030",
+  "map_name": "Watch Out for Icy Path I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001031",
+  "map_name": "Watch Out for Icy Path II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001034",
+  "map_name": "The Crown-Flyer",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001035",
+  "map_name": "Icy Cold Field",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001040",
+  "map_name": "Ice Valley I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001041",
+  "map_name": "Ice Valley II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001033",
+  "map_name": "Cold Field II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1048,
+  "map_id": "020001042",
+  "map_name": "Sharp Cliff I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001040",
+  "map_name": "Ice Valley I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001041",
+  "map_name": "Ice Valley II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001035",
+  "map_name": "Icy Cold Field",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001042",
+  "map_name": "Sharp Cliff I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001030",
+  "map_name": "Watch Out for Icy Path I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1049,
+  "map_id": "020001033",
+  "map_name": "Cold Field II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1050,
+  "map_id": "020001074",
+  "map_name": "The Cave of Trial III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1050,
+  "map_id": "020001071",
+  "map_name": "The Cave of Trial I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 46,
+  "map_id": "010003094",
+  "map_name": "Dangerous Croko II",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 46,
+  "map_id": "010003093",
+  "map_name": "Dangerous Croko I",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 1051,
+  "map_id": "020000088",
+  "map_name": "Cloud Park VI",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1051,
+  "map_id": "020000087",
+  "map_name": "Cloud Park V",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1052,
+  "map_id": "020000053",
+  "map_name": "Garden of Red II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1052,
+  "map_id": "020000054",
+  "map_name": "Stairway to the Sky I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1054,
+  "map_id": "020000071",
+  "map_name": "Garden of Green II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1054,
+  "map_id": "020000054",
+  "map_name": "Stairway to the Sky I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1053,
+  "map_id": "020000054",
+  "map_name": "Stairway to the Sky I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1053,
+  "map_id": "020000061",
+  "map_name": "Garden of Yellow II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 61,
+  "map_id": "010006150",
+  "map_name": "Lingering Regret",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 61,
+  "map_id": "010006140",
+  "map_name": "Decayed Tunnel III",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 1055,
+  "map_id": "020001032",
+  "map_name": "Cold Field I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1055,
+  "map_id": "020001033",
+  "map_name": "Cold Field II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1055,
+  "map_id": "020001051",
+  "map_name": "Wolf Territory II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1055,
+  "map_id": "020001031",
+  "map_name": "Watch Out for Icy Path II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1055,
+  "map_id": "020001050",
+  "map_name": "Wolf Territory I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 47,
+  "map_id": "010002026",
+  "map_name": "The Forest of Evil II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 47,
+  "map_id": "010002025",
+  "map_name": "The Forest of Evil I",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 700002,
+  "map_id": "010005078",
+  "map_name": "The Grave of Mushmom",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1056,
+  "map_id": "020001043",
+  "map_name": "Sharp Cliff II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1056,
+  "map_id": "020001052",
+  "map_name": "Dangerous Cliff",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1056,
+  "map_id": "020001042",
+  "map_name": "Sharp Cliff I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 62,
+  "map_id": "010006160",
+  "map_name": "Precipice of Darkness",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 62,
+  "map_id": "010006162",
+  "map_name": "Another Sanctuary",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 62,
+  "map_id": "010006161",
+  "map_name": "Dilapidated Tomb",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 62,
+  "map_id": "010006121",
+  "map_name": "Someone Else's Grave",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001105",
+  "map_name": "Golem's Temple III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001102",
+  "map_name": "The Entrance of Golem's Temple",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001103",
+  "map_name": "Golem's Temple I",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001106",
+  "map_name": "Golem's Temple IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001104",
+  "map_name": "Golem's Temple II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001101",
+  "map_name": "The Breathing Rock",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 48,
+  "map_id": "010001100",
+  "map_name": "Henesys Dungeon Entrance",
+  "region": "Warning Street"
+ },
+ {
+  "monster_id": 1057,
+  "map_id": "020001042",
+  "map_name": "Sharp Cliff I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1057,
+  "map_id": "020001052",
+  "map_name": "Dangerous Cliff",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1057,
+  "map_id": "020001043",
+  "map_name": "Sharp Cliff II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1058,
+  "map_id": "020001062",
+  "map_name": "Forest of Dead Trees III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1058,
+  "map_id": "020001060",
+  "map_name": "Forest of Dead Trees I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1058,
+  "map_id": "020001061",
+  "map_name": "Forest of Dead Trees II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1058,
+  "map_id": "020001063",
+  "map_name": "Forest of Dead Trees IV",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 67,
+  "map_id": "010004140",
+  "map_name": "Camp 1",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 67,
+  "map_id": "010004141",
+  "map_name": "Camp 2",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 67,
+  "map_id": "010004142",
+  "map_name": "Camp 3",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 67,
+  "map_id": "010004135",
+  "map_name": "Remains <Tomb> II",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 67,
+  "map_id": "010004136",
+  "map_name": "Remains <Tomb> III",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 49,
+  "map_id": "010005054",
+  "map_name": "Sleepy Dungeon V",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 49,
+  "map_id": "010005052",
+  "map_name": "Sleepy Dungeon III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 49,
+  "map_id": "010005053",
+  "map_name": "Sleepy Dungeon IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1059,
+  "map_id": "020001065",
+  "map_name": "Dead Mine II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1059,
+  "map_id": "020001066",
+  "map_name": "Dead Mine III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1059,
+  "map_id": "020001064",
+  "map_name": "Dead Mine I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1059,
+  "map_id": "020001067",
+  "map_name": "Dead Mine IV",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 63,
+  "map_id": "010006161",
+  "map_name": "Dilapidated Tomb",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 63,
+  "map_id": "010006162",
+  "map_name": "Another Sanctuary",
+  "region": "Deep Passage"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001055",
+  "map_name": "Wolf Territory V",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001054",
+  "map_name": "Wolf Territory IV",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001053",
+  "map_name": "Wolf Territory III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001032",
+  "map_name": "Cold Field I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001040",
+  "map_name": "Ice Valley I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001041",
+  "map_name": "Ice Valley II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001033",
+  "map_name": "Cold Field II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001050",
+  "map_name": "Wolf Territory I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1060,
+  "map_id": "020001051",
+  "map_name": "Wolf Territory II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1062,
+  "map_id": "020001034",
+  "map_name": "The Crown-Flyer",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 1062,
+  "map_id": "020001033",
+  "map_name": "Cold Field II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 50,
+  "map_id": "010004102",
+  "map_name": "Dangerous Valley II",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 700003,
+  "map_id": "010006121",
+  "map_name": "Someone Else's Grave",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 51,
+  "map_id": "010005091",
+  "map_name": "Wild Kargo's Area",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 51,
+  "map_id": "010005090",
+  "map_name": "Drake's Meal Table",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 51,
+  "map_id": "010005077",
+  "map_name": "The Tunnel That Lost Light II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 68,
+  "map_id": "010004142",
+  "map_name": "Camp 3",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 68,
+  "map_id": "010004137",
+  "map_name": "Remains <Tomb> IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 68,
+  "map_id": "010004141",
+  "map_name": "Camp 2",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 68,
+  "map_id": "010004140",
+  "map_name": "Camp 1",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 68,
+  "map_id": "010004138",
+  "map_name": "Remains <Cliff>",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 1066,
+  "map_id": "020001043",
+  "map_name": "Sharp Cliff II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1068,
+  "map_id": "020001035",
+  "map_name": "Icy Cold Field",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1068,
+  "map_id": "020001041",
+  "map_name": "Ice Valley II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1073,
+  "map_id": "020001042",
+  "map_name": "Sharp Cliff I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1073,
+  "map_id": "020001043",
+  "map_name": "Sharp Cliff II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1073,
+  "map_id": "020001052",
+  "map_name": "Dangerous Cliff",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 52,
+  "map_id": "010005101",
+  "map_name": "Sanctuary Entrance I",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 52,
+  "map_id": "010005102",
+  "map_name": "Sanctuary Entrance II",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 52,
+  "map_id": "010005103",
+  "map_name": "Sanctuary Entrance III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 52,
+  "map_id": "010005104",
+  "map_name": "Sanctuary Entrance IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1077,
+  "map_id": "020001072",
+  "map_name": "The Cave of Trial II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1077,
+  "map_id": "020001071",
+  "map_name": "The Cave of Trial I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1077,
+  "map_id": "020001074",
+  "map_name": "The Cave of Trial III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 69,
+  "map_id": "010004138",
+  "map_name": "Remains <Cliff>",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 69,
+  "map_id": "010004137",
+  "map_name": "Remains <Tomb> IV",
+  "region": "Victoria Road"
+ },
+ {
+  "monster_id": 1078,
+  "map_id": "020000057",
+  "map_name": "Garden of Darkness II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1078,
+  "map_id": "020000056",
+  "map_name": "Garden of Darkness I",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 1078,
+  "map_id": "020000055",
+  "map_name": "Stairway to the Sky II",
+  "region": "Orbis"
+ },
+ {
+  "monster_id": 53,
+  "map_id": "010005104",
+  "map_name": "Sanctuary Entrance IV",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 53,
+  "map_id": "010005103",
+  "map_name": "Sanctuary Entrance III",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1080,
+  "map_id": "020001050",
+  "map_name": "Wolf Territory I",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1080,
+  "map_id": "020001051",
+  "map_name": "Wolf Territory II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1083,
+  "map_id": "020001041",
+  "map_name": "Ice Valley II",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 700001,
+  "map_id": "010005105",
+  "map_name": "The Cursed Sanctuary",
+  "region": "Dungeon"
+ },
+ {
+  "monster_id": 1084,
+  "map_id": "020001053",
+  "map_name": "Wolf Territory III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1084,
+  "map_id": "020001054",
+  "map_name": "Wolf Territory IV",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1084,
+  "map_id": "020001055",
+  "map_name": "Wolf Territory V",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1085,
+  "map_id": "020001052",
+  "map_name": "Dangerous Cliff",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 1090,
+  "map_id": "020001074",
+  "map_name": "The Cave of Trial III",
+  "region": "El Nath"
+ },
+ {
+  "monster_id": 90,
+  "map_id": "010002043",
+  "map_name": "The Forest of Patience <Step 4>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 90,
+  "map_id": "090040001",
+  "map_name": "Physical Fitness Test <Level 1>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 90,
+  "map_id": "090040004",
+  "map_name": "Physical Fitness Test <Level 4>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 90,
+  "map_id": "010005044",
+  "map_name": "The Deep Forest of Patience <Step 5>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 90,
+  "map_id": "010003100",
+  "map_name": "B1 <Area 1>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 92,
+  "map_id": "010001082",
+  "map_name": "Utah's Pig Farm",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 91,
+  "map_id": "010005044",
+  "map_name": "The Deep Forest of Patience <Step 5>",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 93,
+  "map_id": "010003101",
+  "map_name": "B1 <Area 2>",
+  "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 93,
+  "map_id": "010003106",
+  "map_name": "B3 <Area 1>",
+  "region": "Line 3 Construction Site"
+ }
+]

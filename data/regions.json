@@ -1,0 +1,54 @@
+[
+ {
+  "name": "Deep Passage",
+  "maps": 10
+ },
+ {
+  "name": "Dungeon",
+  "maps": 36
+ },
+ {
+  "name": "El Nath",
+  "maps": 28
+ },
+ {
+  "name": "Florina Road",
+  "maps": 5
+ },
+ {
+  "name": "Hidden Street",
+  "maps": 45
+ },
+ {
+  "name": "Kerning City Subway",
+  "maps": 8
+ },
+ {
+  "name": "Line 3 Construction Site",
+  "maps": 6
+ },
+ {
+  "name": "Maple Road",
+  "maps": 5
+ },
+ {
+  "name": "Orbis",
+  "maps": 35
+ },
+ {
+  "name": "Rainbow Street",
+  "maps": 10
+ },
+ {
+  "name": "Shallow Passage",
+  "maps": 10
+ },
+ {
+  "name": "Victoria Road",
+  "maps": 80
+ },
+ {
+  "name": "Warning Street",
+  "maps": 16
+ }
+]
