@@ -1,10 +1,10 @@
 /* Bestiario Maple Classic — service worker
    App shell + datos: cache-first con actualización en segundo plano,
    para consultar sin conexión lo ya cargado. */
-const CACHE = 'bestiario-v6';
+const CACHE = 'bestiario-v7';
 const CORE = [
   './', './index.html', './app.js', './manifest.json',
-  './assets/icon-192.png', './assets/icon-512.png',
+  './assets/icon-192.png', './assets/icon-512.png', './assets/banner.jpg',
   './data/monsters.json', './data/items.json', './data/monster_drops.json',
   './data/maps.json', './data/monster_maps.json', './data/regions.json',
   './data/market_prices.json', './data/sources.json', './data/locations.json'
