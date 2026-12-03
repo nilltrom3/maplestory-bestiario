@@ -1,7 +1,7 @@
 /* Bestiario Maple Classic — service worker
    App shell + datos: cache-first con actualización en segundo plano,
    para consultar sin conexión lo ya cargado. */
-const CACHE = 'bestiario-v3';
+const CACHE = 'bestiario-v4';
 const CORE = [
   './', './index.html', './app.js', './manifest.json',
   './assets/icon-192.png', './assets/icon-512.png',

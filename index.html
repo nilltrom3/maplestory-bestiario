@@ -22,7 +22,7 @@ html,body{margin:0; padding:0; overflow-x:hidden}
 body{background:var(--navy); color:var(--txt);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; min-height:100vh}
 /* ---------- Encabezado escénico ---------- */
-.hero{position:relative; overflow:hidden; text-align:center; padding:20px 12px 14px;
+.hero{position:relative; overflow:hidden; text-align:center; padding:56px 12px 34px;
   background:
     radial-gradient(120px 60px at 12% 30%, rgba(255,255,255,.85), rgba(255,255,255,0) 70%),
     radial-gradient(160px 80px at 88% 22%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
@@ -34,6 +34,7 @@ body{background:var(--navy); color:var(--txt);
     radial-gradient(90px 30px at 62% 100%, #2e9e4f 98%, transparent),
     radial-gradient(70px 26px at 88% 100%, #37b45c 98%, transparent);
   opacity:.9}
+.hero>*{position:relative; z-index:1}
 .hero .logo{display:block; width:118px; height:118px; margin:2px auto 8px; border-radius:26px; box-shadow:0 6px 22px rgba(0,0,0,.45)}
 .hero h1{margin:0; font-size:30px; font-weight:900; color:#fff; letter-spacing:.5px;
   text-shadow:0 2px 0 #0a2a6b, 0 4px 10px rgba(0,0,0,.45)}
