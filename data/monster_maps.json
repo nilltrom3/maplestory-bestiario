@@ -5524,5 +5524,17 @@
   "map_id": "010003106",
   "map_name": "B3 <Area 1>",
   "region": "Line 3 Construction Site"
+ },
+ {
+  "monster_id": 800024,
+  "map_id": "primrose-hill",
+  "map_name": "Primrose Hill",
+  "region": "Hidden Street"
+ },
+ {
+  "monster_id": 800022,
+  "map_id": "primrose-hill",
+  "map_name": "Primrose Hill",
+  "region": "Hidden Street"
  }
 ]

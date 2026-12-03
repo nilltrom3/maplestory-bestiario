@@ -1,13 +1,13 @@
 /* Bestiario Maple Classic — service worker
    App shell + datos: cache-first con actualización en segundo plano,
    para consultar sin conexión lo ya cargado. */
-const CACHE = 'bestiario-v1';
+const CACHE = 'bestiario-v2';
 const CORE = [
   './', './index.html', './app.js', './manifest.json',
   './assets/icon-192.png', './assets/icon-512.png',
   './data/monsters.json', './data/items.json', './data/monster_drops.json',
   './data/maps.json', './data/monster_maps.json', './data/regions.json',
-  './data/market_prices.json', './data/sources.json'
+  './data/market_prices.json', './data/sources.json', './data/locations.json'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

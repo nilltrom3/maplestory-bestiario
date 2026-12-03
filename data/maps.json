@@ -5917,5 +5917,24 @@
   "how_to_get": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
+ },
+ {
+  "id": "primrose-hill",
+  "name": "Primrose Hill",
+  "region": "Hidden Street",
+  "monsters": [
+   800022,
+   800024
+  ],
+  "level_range": [
+   11,
+   15
+  ],
+  "has_boss": false,
+  "image": null,
+  "connected": null,
+  "how_to_get": null,
+  "source": "maplestory-classic.com",
+  "updated_at": "2026-12-03"
  }
 ]

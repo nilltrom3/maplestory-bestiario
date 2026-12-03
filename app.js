@@ -30,7 +30,8 @@ const I18N = {
     col_item: 'Objeto', col_type: 'Tipo', col_rate: 'Tasa (ref.)',
     drop_rate: 'Prob. de drop', scroll_success: 'Éxito del scroll', no_rate: 'sin tasa publicada',
     ref_note: 'Tasas de referencia (OSMLib vía MeowDB): las tasas exactas de Classic no son públicas. La «Prob. de drop» es la probabilidad de que el monstruo suelte el ítem; el «Éxito del scroll» es otra cosa: la probabilidad de que el scroll funcione al usarlo.',
-    where: 'Dónde aparece', main_map: 'Mapa principal', respawn: 'Reaparición',
+    where: 'Dónde aparece', main_map: 'Mapa principal', best_place: 'Mejor lugar', spawns: 'apariciones en el mapa',
+    also_here: 'También aparece aquí', respawn: 'Reaparición',
     respawn_map_timer: 'Temporizador del mapa', respawn_window: 'Ventana reportada por canal',
     respawn_note: 'Estimación según reportes de jugadores; no es un dato oficial en tiempo real.',
     timer_title: 'Temporizador de boss (manual)', timer_help: 'Registra la muerte y el canal: la app estima la próxima ventana. Solo funciona con la app abierta.',
@@ -69,7 +70,8 @@ const I18N = {
     col_item: 'Item', col_type: 'Type', col_rate: 'Rate (ref.)',
     drop_rate: 'Drop chance', scroll_success: 'Scroll success', no_rate: 'no published rate',
     ref_note: 'Reference rates (OSMLib via MeowDB): exact Classic rates are not public. "Drop chance" is the probability the monster drops the item; "Scroll success" is different: the chance the scroll works when used.',
-    where: 'Where it appears', main_map: 'Main map', respawn: 'Respawn',
+    where: 'Where it appears', main_map: 'Main map', best_place: 'Best place', spawns: 'spawns on this map',
+    also_here: 'Also found here', respawn: 'Respawn',
     respawn_map_timer: 'Map timer', respawn_window: 'Reported window per channel',
     respawn_note: 'Estimate from player reports; not official real-time data.',
     timer_title: 'Boss timer (manual)', timer_help: 'Log the kill and channel: the app estimates the next window. Only works while the app is open.',
@@ -122,14 +124,35 @@ async function loadData() {
   const over = localStorage.getItem('bestiario_override');
   if (over) { try { DB = JSON.parse(over); return; } catch (e) { /* sigue con fetch */ } }
   const get = f => fetch('data/' + f).then(r => r.json());
-  const [monsters, items, drops, maps, monsterMaps, regions, sources] = await Promise.all([
+  const [monsters, items, drops, maps, monsterMaps, regions, sources, locations] = await Promise.all([
     get('monsters.json'), get('items.json'), get('monster_drops.json'),
-    get('maps.json'), get('monster_maps.json'), get('regions.json'), get('sources.json')]);
-  DB = { monsters, items, drops, maps, monsterMaps, regions, sources };
+    get('maps.json'), get('monster_maps.json'), get('regions.json'), get('sources.json'),
+    get('locations.json').catch(() => ({}))]);
+  DB = { monsters, items, drops, maps, monsterMaps, regions, sources, locations };
 }
 const dropsOf = mid => DB.drops.filter(d => d.monster_id === mid);
 const itemByName = name => DB.items.find(i => i.name === name);
 const mapsOf = mid => DB.monsterMaps.filter(x => x.monster_id === mid);
+/* Mejor lugar: si hay conteo de apariciones (datos de ubicaciones de Maple
+   Precios), gana el mapa con más apariciones; si no, el primer mapa de la
+   lista de las fuentes. La ruta solo se muestra cuando corresponde a ese mapa. */
+function bestMapOf(m) {
+  const rows = mapsOf(m.id);
+  if (!rows.length) return null;
+  const loc = (DB.locations || {})[m.name];
+  if (loc && Array.isArray(loc.maps) && loc.maps.length) {
+    const byName = {};
+    for (const lm of loc.maps) byName[lm.map] = lm.spawns;
+    const withSpawns = rows.filter(r => byName[r.map_name] != null)
+      .sort((a, b) => byName[b.map_name] - byName[a.map_name]);
+    if (withSpawns.length) {
+      const top = withSpawns[0];
+      const route = loc.route && loc.route.includes(top.map_name) ? loc.route : null;
+      return { row: top, spawns: byName[top.map_name], route };
+    }
+  }
+  return { row: rows[0], spawns: null, route: null };
+}
 const monstersInMap = mapId => DB.monsterMaps.filter(x => x.map_id === mapId)
   .map(x => byId(DB.monsters, x.monster_id)).filter(Boolean);
 
@@ -165,7 +188,7 @@ function renderMonsters() {
     <button class="mrow ${selMonster === m.id ? 'sel' : ''}" data-mid="${m.id}">
       <img loading="lazy" referrerpolicy="no-referrer" src="${m.sprite}" alt="${m.name}"
            onerror="this.style.visibility='hidden'">
-      <span><span class="nm">${m.name}</span><br><span class="lv">Lv. ${m.level} · HP ${fmt(m.hp)}</span></span>
+      <span><span class="nm">${m.name}</span><br><span class="lv">Lv. ${m.level} · HP ${fmt(m.hp)} · EXP ${fmt(m.exp) ?? '—'}</span></span>
       <span class="cls ${m.class}">${t('class_' + m.class)}</span><span class="chev">›</span>
     </button>`).join('') || `<div class="empty">—</div>`;
 }
@@ -202,6 +225,7 @@ function sortedDrops(m) {
 function detailHTML(m) {
   const fav = isFav('monsters', m.id);
   const maps = mapsOf(m.id);
+  const best = bestMapOf(m);
   const ds = sortedDrops(m);
   let body = '';
   if (detailTab === 'drops') {
@@ -233,10 +257,19 @@ function detailHTML(m) {
       ${m.respawn.map_timer_min ? `<p>${t('respawn_map_timer')}: <b>${m.respawn.map_timer_min} min</b></p>` : ''}
       ${m.respawn.window ? `<p>${t('respawn_window')}: <b>${m.respawn.window[0]}–${m.respawn.window[1]} min</b></p>` : ''}
       <p class="small mut">${t('respawn_note')}</p>${bossTimerHTML(m)}` : '';
+    const others = best ? monstersInMap(best.row.map_id).filter(x => x.id !== m.id) : [];
+    const bestBlock = best ? `
+      <h4>⭐ ${t('best_place')}</h4>
+      <button class="maplink" data-map="${best.row.map_id}" style="border:2px solid var(--gold, #f5b301)">
+          <span>🗺️ <b>${best.row.map_name}</b></span><small>${best.row.region || ''}</small></button>
+      <p style="margin:6px 0">🎯 <b>${t('exp')}: ${fmt(m.exp) ?? t('unconfirmed')}</b> · Lv. ${m.level}${best.spawns != null ? ` · 🐾 ${best.spawns} ${t('spawns')}` : ''}</p>
+      ${best.route ? `<p>🚶 <b>${t('howto')}:</b> ${best.route}</p>` : ''}
+      ${others.length ? `<p class="small mut">${t('also_here')}: ${others.slice(0, 6).map(x => x.name).join(', ')}${others.length > 6 ? '…' : ''}</p>` : ''}` : '';
     body = `
+      ${bestBlock}
       <h4>📍 ${t('where')}</h4>
       ${maps.length ? maps.map(x => `<button class="maplink" data-map="${x.map_id}">
-          <span>🗺️ ${x.map_name}</span><small>${x.region || ''}</small></button>`).join('')
+          <span>🗺️ ${x.map_name}${best && x.map_id === best.row.map_id ? ' ⭐' : ''}</span><small>${x.region || ''}${best && x.map_id === best.row.map_id ? ' · ' + t('best_place') : ''}</small></button>`).join('')
         : `<p class="mut">${t('no_maps')}</p>`}
       ${resp}
       ${m.attributes && m.attributes.length ? `<h4>✨ ${t('attrs')}</h4>` +
@@ -248,7 +281,7 @@ function detailHTML(m) {
       <img class="big" referrerpolicy="no-referrer" src="${m.sprite}" alt="${m.name}">
       <div><h3>${m.name}<span class="lvbadge">Lv. ${m.level}</span></h3>
       <div class="elemline">${elemText(m)}</div>
-      <div class="small mut">${t('class_' + m.class)}${maps.length ? ' · ' + t('main_map') + ': ' + maps[0].map_name : ''}</div></div>
+      <div class="small mut">${t('class_' + m.class)}${best ? ' · ⭐ ' + t('best_place') + ': ' + best.row.map_name : ''}</div></div>
       <button class="favbtn ${fav ? 'on' : ''}" data-favmob="${m.id}" title="★">★</button>
     </div>
     <div class="statgrid">

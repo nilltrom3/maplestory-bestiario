@@ -2682,114 +2682,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Pie Flour",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/pie-flour.webp",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Milk Jug",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/milk-jug.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Pumpkin Piece",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/pumpkin-piece.webp",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Autumn Leaf Wreath",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/autumn-leaf-wreath.webp",
-  "category": "Especiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Pumpkin Pie",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/pumpkin-pie.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Cranberry Sauce",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/cranberry-sauce.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Turkey Leg",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/turkey-leg.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Gravy",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/gravy.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Roasted Turkey",
-  "item_id": null,
-  "icon": "https://maplestory-classic.com/img/entities/items/roasted-turkey.webp",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Leaf",
   "item_id": 4000011,
   "icon": "https://cdn.meowdb.com/icons/4000011.png",
@@ -5982,60 +5874,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Blue Malady's Candy",
-  "item_id": 2022107,
-  "icon": "https://cdn.meowdb.com/icons/2022107.png",
-  "category": "Pociones",
-  "subtype": "Food",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 415,
-   "low": 400,
-   "high": 420,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Red Malady's Candy",
-  "item_id": 2022106,
-  "icon": "https://cdn.meowdb.com/icons/2022106.png",
-  "category": "Pociones",
-  "subtype": "Food",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 300,
-   "low": 300,
-   "high": 300,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Green Malady's Candy",
-  "item_id": 2022105,
-  "icon": "https://cdn.meowdb.com/icons/2022105.png",
-  "category": "Pociones",
-  "subtype": "Food",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 300,
-   "low": 300,
-   "high": 320,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Stirge Wing",
   "item_id": 4000017,
   "icon": "https://cdn.meowdb.com/icons/4000017.png",
@@ -8202,18 +8040,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Spiderweb",
-  "item_id": 4000066,
-  "icon": "https://cdn.meowdb.com/icons/4000066.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Forked Dagger",
   "item_id": 1332008,
   "icon": "https://cdn.meowdb.com/icons/1332008.png",
@@ -8300,18 +8126,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Red Engrit",
-  "item_id": 1051006,
-  "icon": "https://cdn.meowdb.com/icons/1051006.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -9072,18 +8886,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Sticky Spiderweb",
-  "item_id": 4000068,
-  "icon": "https://cdn.meowdb.com/icons/4000068.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "White Potion",
   "item_id": 2000002,
   "icon": "https://cdn.meowdb.com/icons/2000002.png",
@@ -9152,18 +8954,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Seclusion Wristguard",
-  "item_id": 1092006,
-  "icon": "https://cdn.meowdb.com/icons/1092006.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -9804,18 +9594,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Teddy's Cotton",
-  "item_id": 4000072,
-  "icon": "https://cdn.meowdb.com/icons/4000072.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Black Amoria Skirt",
   "item_id": 1061054,
   "icon": "https://cdn.meowdb.com/icons/1061054.png",
@@ -10356,18 +10134,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Worn-Out Goggle",
-  "item_id": 4000073,
-  "icon": "https://cdn.meowdb.com/icons/4000073.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Kumbi Throwing Stars",
   "item_id": 2070003,
   "icon": "https://cdn.meowdb.com/icons/2070003.png",
@@ -10400,18 +10166,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Toy Drum",
-  "item_id": 4000074,
-  "icon": "https://cdn.meowdb.com/icons/4000074.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -11304,66 +11058,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Teddy's Yellow Ribbon",
-  "item_id": 4000075,
-  "icon": "https://cdn.meowdb.com/icons/4000075.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Steel Briggon",
-  "item_id": 1082040,
-  "icon": "https://cdn.meowdb.com/icons/1082040.png",
-  "category": "Equipamiento",
-  "subtype": "Gloves",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 9999,
-   "low": 9499,
-   "high": 10000,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Great Blue Helmet",
-  "item_id": 1002122,
-  "icon": "https://cdn.meowdb.com/icons/1002122.png",
-  "category": "Equipamiento",
-  "subtype": "Hat",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 7777,
-   "low": 6999,
-   "high": 10000,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Rat Trap",
-  "item_id": 4000076,
-  "icon": "https://cdn.meowdb.com/icons/4000076.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Curse Eye Tail",
   "item_id": 4000027,
   "icon": "https://cdn.meowdb.com/icons/4000027.png",
@@ -12102,36 +11796,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Hard Walnut",
-  "item_id": 4000081,
-  "icon": "https://cdn.meowdb.com/icons/4000081.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Shoes Jump Scroll: Lesser",
-  "item_id": 2040700,
-  "icon": "https://cdn.meowdb.com/icons/2040700.png",
-  "category": "Scrolls",
-  "subtype": "Scroll",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 2500,
-   "low": 2150,
-   "high": 2999,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Tablecloth",
   "item_id": 4000028,
   "icon": "https://cdn.meowdb.com/icons/4000028.png",
@@ -12414,18 +12078,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Toy Duckling",
-  "item_id": 4000080,
-  "icon": "https://cdn.meowdb.com/icons/4000080.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Soft Feather",
   "item_id": 4003003,
   "icon": "https://cdn.meowdb.com/icons/4003003.png",
@@ -12488,30 +12140,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Clock Spring",
-  "item_id": 4000082,
-  "icon": "https://cdn.meowdb.com/icons/4000082.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Bloctopus Key Chain",
-  "item_id": 4000084,
-  "icon": "https://cdn.meowdb.com/icons/4000084.png",
-  "category": "Misiones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -13386,18 +13014,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Propeller",
-  "item_id": 4000087,
-  "icon": "https://cdn.meowdb.com/icons/4000087.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Purple Shadow Pants",
   "item_id": 1061067,
   "icon": "https://cdn.meowdb.com/icons/1061067.png",
@@ -13430,18 +13046,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Panda Doll",
-  "item_id": 4000086,
-  "icon": "https://cdn.meowdb.com/icons/4000086.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -13514,18 +13118,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Cog",
-  "item_id": 4000089,
-  "icon": "https://cdn.meowdb.com/icons/4000089.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -13902,30 +13494,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Motor",
-  "item_id": 4000088,
-  "icon": "https://cdn.meowdb.com/icons/4000088.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Plastic Crown",
-  "item_id": 4000090,
-  "icon": "https://cdn.meowdb.com/icons/4000090.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Lorang Claw",
   "item_id": 4000032,
   "icon": "https://cdn.meowdb.com/icons/4000032.png",
@@ -14106,18 +13674,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Plane Controller",
-  "item_id": 4000091,
-  "icon": "https://cdn.meowdb.com/icons/4000091.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Blood Avarice",
   "item_id": 1472015,
   "icon": "https://cdn.meowdb.com/icons/1472015.png",
@@ -14265,30 +13821,6 @@
   "npc_price": null,
   "fm": null,
   "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Small Egg",
-  "item_id": 4000092,
-  "icon": "https://cdn.meowdb.com/icons/4000092.png",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Space Food",
-  "item_id": 4000095,
-  "icon": "https://cdn.meowdb.com/icons/4000095.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
  {
@@ -14808,18 +14340,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Table Clock",
-  "item_id": 4000094,
-  "icon": "https://cdn.meowdb.com/icons/4000094.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Gold Brace",
   "item_id": 1082059,
   "icon": "https://cdn.meowdb.com/icons/1082059.png",
@@ -14964,57 +14484,9 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Mateon's Tentacle",
-  "item_id": 4000098,
-  "icon": "https://cdn.meowdb.com/icons/4000098.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Blue Moon Gloves",
   "item_id": 1082074,
   "icon": "https://cdn.meowdb.com/icons/1082074.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Nimble Wristguard",
-  "item_id": 1092007,
-  "icon": "https://cdn.meowdb.com/icons/1092007.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Esther Shield",
-  "item_id": 1092011,
-  "icon": "https://cdn.meowdb.com/icons/1092011.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Cheap Battery",
-  "item_id": 4000097,
-  "icon": "https://cdn.meowdb.com/icons/4000097.png",
   "category": "Materiales",
   "subtype": null,
   "scroll_success": null,
@@ -15183,18 +14655,6 @@
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
   "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Yellow Toy Block",
-  "item_id": 4000100,
-  "icon": "https://cdn.meowdb.com/icons/4000100.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
  {
@@ -15504,18 +14964,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Small Spaceship",
-  "item_id": 4000101,
-  "icon": "https://cdn.meowdb.com/icons/4000101.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Brown Sonata",
   "item_id": 1002179,
   "icon": "https://cdn.meowdb.com/icons/1002179.png",
@@ -15530,36 +14978,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Hero's Gladius",
-  "item_id": 1302014,
-  "icon": "https://cdn.meowdb.com/icons/1302014.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 25500,
-   "low": 15500,
-   "high": 32250,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Jurgen Wristguard",
-  "item_id": 1092008,
-  "icon": "https://cdn.meowdb.com/icons/1092008.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -15660,18 +15078,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Mechanical Heart",
-  "item_id": 4000104,
-  "icon": "https://cdn.meowdb.com/icons/4000104.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Jeweled Katar",
   "item_id": 1302015,
   "icon": "https://cdn.meowdb.com/icons/1302015.png",
@@ -15688,18 +15094,6 @@
   "item_id": 1072120,
   "icon": "https://cdn.meowdb.com/icons/1072120.png",
   "category": "Minerales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Plateon's Helmet",
-  "item_id": 4000103,
-  "icon": "https://cdn.meowdb.com/icons/4000103.png",
-  "category": "Materiales",
   "subtype": null,
   "scroll_success": null,
   "npc_price": null,
@@ -16167,18 +15561,6 @@
   "npc_price": null,
   "fm": null,
   "source": "maplestory-classic.com",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Blue Toy Block",
-  "item_id": 4000106,
-  "icon": "https://cdn.meowdb.com/icons/4000106.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
  {
@@ -16716,18 +16098,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Receiving Apparatus",
-  "item_id": 4000107,
-  "icon": "https://cdn.meowdb.com/icons/4000107.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Green China Pants",
   "item_id": 1060066,
   "icon": "https://cdn.meowdb.com/icons/1060066.png",
@@ -16938,18 +16308,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Mecateon's Laser Gun",
-  "item_id": 4000109,
-  "icon": "https://cdn.meowdb.com/icons/4000109.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Brown China Pants",
   "item_id": 1060065,
   "icon": "https://cdn.meowdb.com/icons/1060065.png",
@@ -16964,18 +16322,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Dark Dome",
-  "item_id": 1002164,
-  "icon": "https://cdn.meowdb.com/icons/1002164.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -19716,18 +19062,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Buffy Hat",
-  "item_id": 4000122,
-  "icon": "https://cdn.meowdb.com/icons/4000122.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "The Gold Dragon",
   "item_id": 1442009,
   "icon": "https://cdn.meowdb.com/icons/1442009.png",
@@ -19953,18 +19287,6 @@
   "name": "Blood Nightfox",
   "item_id": 1002212,
   "icon": "https://cdn.meowdb.com/icons/1002212.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Zombie Teddy Bear",
-  "item_id": 4000123,
-  "icon": "https://cdn.meowdb.com/icons/4000123.png",
   "category": "Materiales",
   "subtype": null,
   "scroll_success": null,
@@ -20292,18 +19614,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Lazy Buffy Marble",
-  "item_id": 4000126,
-  "icon": "https://cdn.meowdb.com/icons/4000126.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Pink Mystique Pants",
   "item_id": 1061087,
   "icon": "https://cdn.meowdb.com/icons/1061087.png",
@@ -20343,18 +19653,6 @@
   "name": "Pink Mystique",
   "item_id": 1041092,
   "icon": "https://cdn.meowdb.com/icons/1041092.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Free Spirit",
-  "item_id": 4000127,
-  "icon": "https://cdn.meowdb.com/icons/4000127.png",
   "category": "Materiales",
   "subtype": null,
   "scroll_success": null,
@@ -20616,18 +19914,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Sealed-up Grandpa Clock",
-  "item_id": 4000129,
-  "icon": "https://cdn.meowdb.com/icons/4000129.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Sparta",
   "item_id": 1402009,
   "icon": "https://cdn.meowdb.com/icons/1402009.png",
@@ -20810,18 +20096,6 @@
    "seen": "hoy",
    "updated_at": "2026-12-02T23:19:53.008280+00:00"
   },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Buffoon's Grandpa Clock",
-  "item_id": 4000132,
-  "icon": "https://cdn.meowdb.com/icons/4000132.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
   "source": "MeowDB / NiaDB",
   "updated_at": "2026-12-03"
  },
@@ -21030,30 +20304,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Evil Spirit",
-  "item_id": 4000134,
-  "icon": "https://cdn.meowdb.com/icons/4000134.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Deep Buffoon's Rock Piece",
-  "item_id": 4000135,
-  "icon": "https://cdn.meowdb.com/icons/4000135.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Black Crystal",
   "item_id": 4020108,
   "icon": "https://cdn.meowdb.com/icons/4020108.png",
@@ -21168,66 +20418,6 @@
   "updated_at": "2026-12-03"
  },
  {
-  "name": "Ghost Pirate Key",
-  "item_id": 4000137,
-  "icon": "https://cdn.meowdb.com/icons/4000137.png",
-  "category": "Misiones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Sealed Teddy Bear",
-  "item_id": 4000138,
-  "icon": "https://cdn.meowdb.com/icons/4000138.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Sunset Dew",
-  "item_id": 2020017,
-  "icon": "https://cdn.meowdb.com/icons/2020017.png",
-  "category": "Pociones",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Dual Pirate's Propeller",
-  "item_id": 4000139,
-  "icon": "https://cdn.meowdb.com/icons/4000139.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Binding Bridle",
-  "item_id": 4000140,
-  "icon": "https://cdn.meowdb.com/icons/4000140.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
   "name": "Bain's Spiky Collar",
   "item_id": 4000141,
   "icon": "https://cdn.meowdb.com/icons/4000141.png",
@@ -21243,96 +20433,6 @@
   "name": "Dark Carzen Boots",
   "item_id": 1072144,
   "icon": "https://cdn.meowdb.com/icons/1072144.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Viking Sail",
-  "item_id": 4000142,
-  "icon": "https://cdn.meowdb.com/icons/4000142.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Sealed Bottle",
-  "item_id": 4000143,
-  "icon": "https://cdn.meowdb.com/icons/4000143.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Blue Lorin",
-  "item_id": 1082092,
-  "icon": "https://cdn.meowdb.com/icons/1082092.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Gigantic Viking Hat",
-  "item_id": 4000144,
-  "icon": "https://cdn.meowdb.com/icons/4000144.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Ice Piece",
-  "item_id": 4000145,
-  "icon": "https://cdn.meowdb.com/icons/4000145.png",
-  "category": "Materiales",
-  "subtype": null,
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": null,
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Unagi",
-  "item_id": 2022003,
-  "icon": "https://cdn.meowdb.com/icons/2022003.png",
-  "category": "Materiales",
-  "subtype": "Food",
-  "scroll_success": null,
-  "npc_price": null,
-  "fm": {
-   "median": 600,
-   "low": 590,
-   "high": 600,
-   "seen": "hoy",
-   "updated_at": "2026-12-02T23:19:53.008280+00:00"
-  },
-  "source": "MeowDB / NiaDB",
-  "updated_at": "2026-12-03"
- },
- {
-  "name": "Gatekeeper Armband",
-  "item_id": 4000146,
-  "icon": "https://cdn.meowdb.com/icons/4000146.png",
   "category": "Materiales",
   "subtype": null,
   "scroll_success": null,

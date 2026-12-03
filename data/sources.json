@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:01:21.607071+00:00",
+ "generated_at": "2026-12-03T19:00:00+00:00",
  "sources": [
   {
    "name": "MeowDB / NiaDB",
@@ -10,6 +10,11 @@
    "name": "maplestory-classic.com",
    "url": "https://maplestory-classic.com/monsters",
    "used_for": "drops observados en Classic (sin tasa) y precios Free Market vía Maple Precios"
+  },
+  {
+   "name": "Maple Precios (ubicaciones de Nilltrom)",
+   "url": "https://nilltrom3.github.io/maple-precios/",
+   "used_for": "conteo de apariciones por mapa y rutas «cómo llegar» para el mejor lugar de cada monstruo"
   }
  ],
  "honesty": "Las tasas exactas de drop de Classic no son públicas: todas las tasas mostradas son de referencia (OSMLib). Lo no confirmado se muestra como «Sin confirmar» / «No disponible»."
