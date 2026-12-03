@@ -25,6 +25,8 @@ const I18N = {
     level: 'Nivel', hp: 'HP', mp: 'MP', exp: 'EXP', mesos: 'Mesos', watk: 'W.ATK', matk: 'M.ATK',
     wdef: 'W.DEF', mdef: 'M.DEF', acc: 'Precisión', avoid: 'Evasión',
     unconfirmed: 'Sin confirmar', notavail: 'No disponible',
+    src_classic: '✔ Observado en Classic', src_ref: 'Referencia · Maple viejo',
+    single_source: 'Stats de una sola fuente (índice de MeowDB), sin segunda confirmación.',
     weak: 'Débil a', immune: 'Inmune a', noelem: 'Sin debilidad elemental registrada',
     tab_d: 'Drops', tab_r: 'Tasa de Drop', tab_i: 'Info',
     col_item: 'Objeto', col_type: 'Tipo', col_rate: 'Tasa (ref.)',
@@ -65,6 +67,8 @@ const I18N = {
     level: 'Level', hp: 'HP', mp: 'MP', exp: 'EXP', mesos: 'Mesos', watk: 'W.ATK', matk: 'M.ATK',
     wdef: 'W.DEF', mdef: 'M.DEF', acc: 'Accuracy', avoid: 'Avoidability',
     unconfirmed: 'Unconfirmed', notavail: 'Not available',
+    src_classic: '✔ Seen in Classic', src_ref: 'Reference · old Maple',
+    single_source: 'Single-source stats (MeowDB index), no second confirmation.',
     weak: 'Weak to', immune: 'Immune to', noelem: 'No elemental weakness recorded',
     tab_d: 'Drops', tab_r: 'Drop Rate', tab_i: 'Info',
     col_item: 'Item', col_type: 'Type', col_rate: 'Rate (ref.)',
@@ -207,8 +211,11 @@ function dropRow(d, m) {
   const scroll = it.category === 'Scrolls'
     ? `<small style="display:block;color:#5a6c9e">${t('scroll_success')}: ${it.scroll_success != null ? it.scroll_success + '%' : t('unconfirmed')}</small>` : '';
   const fm = it.fm && it.fm.median ? `<small style="display:block;color:#5a6c9e">${t('price_fm')}: ${fmt(it.fm.median)}</small>` : '';
+  const srcb = d.source === 'maplestory-classic.com'
+    ? `<span class="srcb ok">${t('src_classic')}</span>`
+    : `<span class="srcb ref">${t('src_ref')}</span>`;
   return `<tr>
-    <td>${it.icon ? `<img loading="lazy" referrerpolicy="no-referrer" src="${it.icon}" alt="" onerror="this.style.display='none'">` : ''}<b>${d.item}</b>${scroll}${fm}</td>
+    <td>${it.icon ? `<img loading="lazy" referrerpolicy="no-referrer" src="${it.icon}" alt="" onerror="this.style.display='none'">` : ''}<b>${d.item}</b>${srcb}${scroll}${fm}</td>
     <td><span class="rdot" style="background:${rar.color}"></span>${it.category || '—'}<small style="display:block;color:#5a6c9e">${rar[LANG]}</small></td>
     <td>${rate}</td></tr>`;
 }
@@ -274,6 +281,7 @@ function detailHTML(m) {
       ${resp}
       ${m.attributes && m.attributes.length ? `<h4>✨ ${t('attrs')}</h4>` +
         m.attributes.map(a => `<span class="tag">${a}</span>`).join('') : ''}
+      ${m.single_source ? `<p class="small" style="color:#f5b301">⚠️ ${t('single_source')}</p>` : ''}
       <p class="small mut" style="margin-top:14px">${t('source')}: ${m.source} · ${t('updated')}: ${m.updated_at}</p>`;
   }
   return `<div class="dcard">
