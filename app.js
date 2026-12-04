@@ -399,7 +399,7 @@ function renderMaps() {
   $('#mapcount').textContent = list.length + ' ' + t('maps');
   $('#mapgrid').innerHTML = list.map(mp => `
     <div class="mapcard" data-mapcard="${mp.id}">
-      <img class="mapthumb" loading="lazy" referrerpolicy="no-referrer" src="https://meowdb.com/msclassic/maps/minimaps/${mp.id}.png" alt="" onerror="this.remove()">
+      <img class="mapthumb" loading="lazy" referrerpolicy="no-referrer" src="assets/minimaps/${mp.id}.png" alt="" onerror="this.remove()">
       <span class="rg">${mp.region || ''}</span><b>${mp.name}</b>
       <div class="mt">👾 ${mp.monsters.length} ${t('monsters')}<br>
       🎚️ ${t('lvl_range')}: ${mp.level_range ? mp.level_range[0] + '–' + mp.level_range[1] : '—'}
@@ -419,7 +419,7 @@ function openMap(mapId) {
       <button class="favbtn ${fav ? 'on' : ''}" id="mapFav" style="margin-left:auto">★</button>
     </div>
     <h4>🗺️ ${t('minimap')}</h4>
-    <img class="mapimg" loading="lazy" referrerpolicy="no-referrer" src="https://meowdb.com/msclassic/maps/minimaps/${mp.id}.png" alt="${mp.name}" onerror="this.previousElementSibling.remove(); this.remove()">
+    <img class="mapimg" loading="lazy" referrerpolicy="no-referrer" src="assets/minimaps/${mp.id}.png" alt="${mp.name}" onerror="this.previousElementSibling.remove(); this.remove()">
     <h4>👾 ${t('monsters')}</h4>
     ${mons.map(m => `<button class="maplink" data-openmob="${m.id}">
       <span><img loading="lazy" referrerpolicy="no-referrer" src="${m.sprite}" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:8px" onerror="this.style.display='none'">${m.name}</span>
