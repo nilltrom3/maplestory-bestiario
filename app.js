@@ -32,7 +32,7 @@ const I18N = {
     col_item: 'Objeto', col_type: 'Tipo', col_rate: 'Tasa (ref.)',
     drop_rate: 'Prob. de drop', scroll_success: 'Éxito del scroll', no_rate: 'sin tasa publicada',
     ref_note: 'Tasas de referencia (OSMLib vía MeowDB): las tasas exactas de Classic no son públicas. La «Prob. de drop» es la probabilidad de que el monstruo suelte el ítem; el «Éxito del scroll» es otra cosa: la probabilidad de que el scroll funcione al usarlo.',
-    where: 'Dónde aparece', main_map: 'Mapa principal', best_place: 'Mejor lugar', spawns: 'apariciones en el mapa',
+    where: 'Dónde aparece', minimap: 'Así es el mapa', main_map: 'Mapa principal', best_place: 'Mejor lugar', spawns: 'apariciones en el mapa',
     also_here: 'También aparece aquí', respawn: 'Reaparición',
     respawn_map_timer: 'Temporizador del mapa', respawn_window: 'Ventana reportada por canal',
     respawn_note: 'Estimación según reportes de jugadores; no es un dato oficial en tiempo real.',
@@ -74,7 +74,7 @@ const I18N = {
     col_item: 'Item', col_type: 'Type', col_rate: 'Rate (ref.)',
     drop_rate: 'Drop chance', scroll_success: 'Scroll success', no_rate: 'no published rate',
     ref_note: 'Reference rates (OSMLib via MeowDB): exact Classic rates are not public. "Drop chance" is the probability the monster drops the item; "Scroll success" is different: the chance the scroll works when used.',
-    where: 'Where it appears', main_map: 'Main map', best_place: 'Best place', spawns: 'spawns on this map',
+    where: 'Where it appears', minimap: 'Map layout', main_map: 'Main map', best_place: 'Best place', spawns: 'spawns on this map',
     also_here: 'Also found here', respawn: 'Respawn',
     respawn_map_timer: 'Map timer', respawn_window: 'Reported window per channel',
     respawn_note: 'Estimate from player reports; not official real-time data.',
@@ -399,6 +399,7 @@ function renderMaps() {
   $('#mapcount').textContent = list.length + ' ' + t('maps');
   $('#mapgrid').innerHTML = list.map(mp => `
     <div class="mapcard" data-mapcard="${mp.id}">
+      <img class="mapthumb" loading="lazy" referrerpolicy="no-referrer" src="https://meowdb.com/msclassic/maps/minimaps/${mp.id}.png" alt="" onerror="this.remove()">
       <span class="rg">${mp.region || ''}</span><b>${mp.name}</b>
       <div class="mt">👾 ${mp.monsters.length} ${t('monsters')}<br>
       🎚️ ${t('lvl_range')}: ${mp.level_range ? mp.level_range[0] + '–' + mp.level_range[1] : '—'}
@@ -417,6 +418,8 @@ function openMap(mapId) {
       <div class="small mut">${t('lvl_range')}: ${mp.level_range ? mp.level_range[0] + '–' + mp.level_range[1] : '—'} · ${mons.length} ${t('monsters')}</div></div>
       <button class="favbtn ${fav ? 'on' : ''}" id="mapFav" style="margin-left:auto">★</button>
     </div>
+    <h4>🗺️ ${t('minimap')}</h4>
+    <img class="mapimg" loading="lazy" referrerpolicy="no-referrer" src="https://meowdb.com/msclassic/maps/minimaps/${mp.id}.png" alt="${mp.name}" onerror="this.previousElementSibling.remove(); this.remove()">
     <h4>👾 ${t('monsters')}</h4>
     ${mons.map(m => `<button class="maplink" data-openmob="${m.id}">
       <span><img loading="lazy" referrerpolicy="no-referrer" src="${m.sprite}" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:8px" onerror="this.style.display='none'">${m.name}</span>
